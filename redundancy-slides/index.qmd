@@ -1,0 +1,610 @@
+---
+title: "The Second Copy"
+subtitle: "Redundancy, from one server to one planet: what each copy buys, and what it moves the single point of failure onto"
+author: "CS 4140 — Software Engineering"
+date: today
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    css: assets/fonts.css
+    html-math-method: plain
+    slide-number: true
+    incremental: false
+    progress: true
+    hash: true
+    center: false
+    code-line-numbers: true
+    footer: "CS 4140 — Redundancy"
+    margin: 0.09
+---
+
+## One server is one point of failure {.smaller}
+
+<div class="beat">The claim</div>
+
+And so is the thing you put in front of it to fix that.
+
+![](figs/fig-ladder.svg)
+
+> Redundancy does not remove the single point of failure. It moves the
+> decision up one level.
+
+# Part 0 — The Promise
+
+## Every level answers the same four questions {.smaller}
+
+<div class="beat">The mechanism</div>
+
+| | the question |
+|---|---|
+| **detect** | who notices the failure, and how late? |
+| **decide** | who is allowed to promote the copy, and what stops two from deciding? |
+| **fence** | how is the loser stopped from still writing? |
+| **find** | how do clients learn the new address? |
+
+Every part of this lecture fills this table in at one level. The last slide of
+the deck is all five levels of it at once.
+
+## Two copies only help if they fail independently {.smaller}
+
+<div class="beat">The cost</div>
+
+![](figs/fig-independence.svg)
+
+Two servers in parallel is better than one. The same two servers behind one
+load balancer is a *series* circuit, and two 99.9% parts in series are worse
+than one.
+
+> Redundancy is a property of the failure, not of the count.
+
+## Two words borrowed from the last lecture {.smaller}
+
+<div class="beat">The mechanism</div>
+
+> **Commit point:** the single instant at which a set of writes becomes
+> visible, durable and ordered — and there is exactly one per transaction.
+
+> **Split brain**: two nodes each believing they are the one in charge,
+> both accepting writes, with no way to reconcile them.
+
+You do not need the rest of that lecture. You need to know that a commit point
+is a *decision*, and that two of them is not twice as good.
+
+# Part I — One Becomes Two
+
+## Two identical servers behind one address {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-lb.svg)
+
+The cheapest redundancy there is, and the only level where the fix is this
+small: run a second copy, point one address at both, and let the load balancer
+choose.
+
+Nothing about the application changes. That is the whole appeal, and it is
+also why the next two slides are about what did *not* get fixed.
+
+## "Stateless" means the state has somewhere else to be {.smaller}
+
+<div class="beat">The problem</div>
+
+A web server is never actually stateless. It holds:
+
+| what | where it goes instead |
+|---|---|
+| the session | a signed cookie, or a shared store |
+| uploaded files | an object store, not the local disk |
+| configuration and secrets | a secret manager, not `/etc` |
+| logs and metrics | a collector, not a file |
+| TLS keys | the load balancer, or a shared store |
+
+**"Stateless" is a claim that every piece of state has a home that is not this
+machine.** If one of them does not, you have two servers and one of them is
+special — and the special one is a single point of failure.
+
+## A failover is not graceful: the request is lost {.smaller}
+
+<div class="beat">The cost</div>
+
+![](figs/fig-lost.svg)
+
+The health check is a detector, and a detector takes time to be sure. Three
+failures two seconds apart is six seconds in which the load balancer is still
+sending to a dead server.
+
+Those requests are gone. The system recovers; the *requests* do not.
+
+> A failover is seamless only if the client retries — which means the request
+> has to be safe to retry.
+
+That is why idempotency keys exist, and why a `POST` that charges a card needs
+one before it can be retried by anything.
+
+## And now the load balancer is the single point of failure {.smaller}
+
+<div class="beat">The turn</div>
+
+You fixed the server. You did not remove the failure; you moved it.
+
+The load balancer is now a machine that must be up, and it is holding the one
+thing the servers no longer hold: **the address clients use**.
+
+So you make it two as well. And that is a much harder problem, because unlike a
+web server, a load balancer *cannot* be stateless — it *is* the address.
+
+# Part II — The Thing In Front
+
+## An address is state, and state needs a decision {.smaller}
+
+<div class="beat">The problem</div>
+
+Two load balancers can hold the same address only if they agree on which one is
+using it. That agreement is the decision, and every mechanism below is a
+different answer to *where it lives*.
+
+| where the decision lives | how it is made |
+|---|---|
+| in the two machines | a heartbeat protocol (VRRP) |
+| in the network | the routing table (anycast) |
+| in a person | a runbook and a DNS change |
+
+All three work. All three fail differently.
+
+## VRRP is a lie two machines agree to tell {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-vrrp.svg)
+
+The master sends an advert every second. The backup hears silence for
+`3 × advert + skew` and takes the address. On a one-second advert that is
+**3.6 seconds** — faster than a health check, and entirely automatic.
+
+The catch is in the third panel. Both machines are healthy. Both believe they
+own the address. **The protocol cannot distinguish "the master is dead" from
+"the network between us is dead",** and it is not asked to.
+
+## The heartbeat link is the new single point of failure {.smaller}
+
+<div class="beat">The cost</div>
+
+A split brain in VRRP is not a rare bug. It is the design, whenever the link
+carries the heartbeat but not the traffic.
+
+- a switch that carries only the adverts
+- a firewall rule that permits the heartbeat and drops the rest
+- a busy machine that misses three adverts while still serving
+
+**Every one of them produces two masters and one address.** The fix is not a
+better protocol; it is a second path for the heartbeat, and a fence for the
+loser — which is the same problem the database will have, two parts from now.
+
+## Anycast makes the routing table the decision {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-anycast.svg)
+
+Announce the same address from two places and the network delivers each client
+to the nearest one. Withdraw an announcement and traffic moves — no election, no
+heartbeat, no two-masters window.
+
+That is a genuinely different failure model, and it buys a lot. It also moves
+the failure into a place you cannot see:
+
+- a BGP session is a *route*, not a health check; it can be up while the
+  service behind it is dead
+- a connection in flight can be re-routed to a different datacenter, and the
+  new one has never heard of that session
+- "nearest" is a property of the network, not of the data, so anycast does
+  nothing about *which copy is correct*
+
+## Affinity is a promise you cannot keep {.smaller}
+
+<div class="beat">The cost</div>
+
+![](figs/fig-affinity.svg)
+
+If a request has to reach the same server twice, you have made the server
+stateful again. The question is only how badly the mapping breaks.
+
+Modulo hashing re-maps **75%** of the keys when you go from three servers to
+four. A hash ring moves **25%**. Neither survives the server *dying* — the keys
+it owned still have to go somewhere.
+
+> Sticky sessions are a cache of a decision that can be revoked at any time.
+
+# Part III — The Application Tier
+
+## OTP in one slide {.smaller}
+
+<div class="beat">The mechanism</div>
+
+| word | what it means here |
+|---|---|
+| **process** | a lightweight unit with its own state; millions per node |
+| **link** | two processes fail together — a local, not a remote, promise |
+| **supervisor** | a process whose only job is to restart its children |
+| **node** | one Erlang VM; nodes can connect and see each other's processes |
+
+A supervisor tree is a **recovery** mechanism. It is not a replication
+mechanism, and that distinction is the whole of this part.
+
+## Three kinds of state, three failure stories {.smaller}
+
+<div class="beat">The problem</div>
+
+| the state | an example | what happens when the node dies |
+|---|---|---|
+| **derived** | a rendered page, a cache | nothing; recompute it |
+| **replicated safely** | presence, counters, a set of ids | converges; a CRDT heals it |
+| **authoritative** | the order, the balance, the seat | **must not fork** — it needs one writer |
+
+Only the first two belong in the cluster. The third belongs in the database,
+and every "my distributed app lost data" story is somebody putting it in the
+cluster anyway.
+
+## The cluster is a mesh, not a copy {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-mesh.svg)
+
+Connect two nodes and the mesh keeps itself full: every node ends up connected
+to every other. That is a **failure detector** — every node learns who is
+alive — and it is very good at that job.
+
+It is not replication. Four nodes is six links; seven is twenty-one. The
+links tell you *who is up*. Nothing in the mesh says *what the value is*.
+
+## A global name is a distributed decision {.smaller}
+
+<div class="beat">The cost</div>
+
+![](figs/fig-cliques.svg)
+
+A mesh cannot be cut in half and still be a mesh. When the link drops, both
+halves see a healthy cluster, and `:global` on each side holds names the other
+cannot see.
+
+Modern OTP does not pretend otherwise: it *disconnects* the minority rather
+than leaving two overlapping views, so the names on the losing side simply
+disappear.
+
+> A global name is a decision made by a quorum you cannot see from here.
+
+That is fine for a cache key or a job lock. It is not fine for anything you
+would be upset to lose.
+
+## State that must not fork goes to the database {.smaller}
+
+<div class="beat">The decision</div>
+
+The rule that follows from the last three slides:
+
+| if the state is | put it in | because |
+|---|---|---|
+| recomputable | the cluster | a restart is the fix |
+| mergeable | the cluster, as a CRDT | both versions can be true |
+| **authoritative** | **one database** | two writers is not a conflict, it is a bug |
+
+The cluster is not the redundancy for your data. It is the redundancy for your
+*availability*, and it earns that by being allowed to lose the state.
+
+## Supervision is recovery, and recovery is not replication {.smaller}
+
+<div class="beat">The turn</div>
+
+A supervisor restarts a dead process in milliseconds, and it will do it on the
+same node, with the same data missing.
+
+| what it gives you | what it does not |
+|---|---|
+| a process that crashes is restarted | the restarted process remembers nothing |
+| a tree of processes that fails together | the state that was in the dead one |
+| a node that can be replaced | a *second* copy while the first is down |
+
+The second column is what "two nodes" was supposed to buy. It is bought by
+replicating the state, not by having two supervisors.
+
+# Part IV — The Database
+
+## Two databases are two truths {.smaller}
+
+<div class="beat">The problem</div>
+
+You cannot fix a database by running two of them, the way you fixed the web
+server. A web server has nothing to agree about. A database has **one row, two
+writers, and a commit point**.
+
+Two primaries means two commit points, which is the split brain from Part 0 —
+except now the data is the thing that forked, and there is no reconciling a
+balance.
+
+> The database is where the decision has to be made by something that can
+> actually make it.
+
+## Copy the log, not the tables {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-log.svg)
+
+A standby replays the primary's write-ahead log. Because the log is a *total
+order of writes*, the standby is a prefix of the primary by construction.
+
+That is what makes promotion possible at all: the replica is not "similar", it
+is the same sequence of decisions, caught up to some point.
+
+Copying tables instead would be copying an answer with no record of how it was
+reached — and no way to know whether the copy is consistent.
+
+## Synchronous is a dial with an availability price {.smaller}
+
+<div class="beat">The cost</div>
+
+![](figs/fig-sync.svg)
+
+`synchronous_standby_names = 'ANY 1 (a, b, c)'` means each commit waits for one
+of three replicas to confirm. It survives two being down.
+
+| setting | a commit waits for | you survive |
+|---|---|---|
+| `ANY 1` | one replica | two down |
+| `ANY 2` | two replicas | one down |
+| all three | every replica | **nothing** |
+
+Turn the dial up and a dead replica stops every write. That is not a bug — it
+is the price of not losing a commit, and it is paid in availability.
+
+## Asynchronous is an RPO you must write down {.smaller}
+
+<div class="beat">The decision</div>
+
+Asynchronous replication does not wait. The primary commits and replies; the
+standby catches up later.
+
+That is fast, and it means **a failover loses whatever had not arrived**. That
+number has a name — the recovery point objective — and it is a decision, not an
+accident.
+
+> If you cannot say how much data a failover may lose, you have not chosen a
+> replication mode. You have defaulted to one.
+
+The honest version of the async slide is a number on a page, agreed by someone
+who owns the data.
+
+## Promotion is a decision, and it needs an authority {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-promotion.svg)
+
+The replica cannot simply notice the primary is gone and take over, because
+"gone" and "slow" look identical from here. Something with a longer memory has
+to decide.
+
+| the authority | what it is |
+|---|---|
+| a lock with a TTL | whoever holds it is the primary |
+| a consensus group | a majority agrees on who holds it |
+| a person | a runbook, and a phone call |
+
+All three are the same shape: **a lease that expires**. The failover waits for
+the lease, not for the network.
+
+## Automation moves the decision, it does not remove it {.smaller}
+
+<div class="beat">The cost</div>
+
+Patroni makes the promotion automatic: it holds a lock in a distributed
+configuration store, and a replica promotes itself when the lock expires.
+
+Now the decision lives in the DCS. Which means:
+
+- the DCS is a new cluster you have to keep available
+- its TTL *is* your failover time, in both directions
+- a DCS that loses quorum freezes every database in it
+
+> Every automatic failover is an authority you agreed to trust. Name it.
+
+# Part V — The Precision Beat
+
+## "Replicated" and "backed up" are not degrees of the same thing {.smaller}
+
+<div class="beat">The claim</div>
+
+![](figs/fig-mistake.svg)
+
+Replication copies **every write**, including the one that was a mistake. A
+`DELETE` reaches all three replicas in about a second, and now all three are
+wrong, consistently and durably.
+
+A backup is a copy from *before*. It is the only thing here that can answer
+"what did this look like an hour ago", and no amount of replication will ever
+give you that.
+
+> Replication protects you from a *failure*. A backup protects you from a
+> *decision*.
+
+## What actually saves you {.smaller}
+
+<div class="beat">The evidence</div>
+
+| the event | what survives it |
+|---|---|
+| a disk fails | a replica |
+| a machine dies | a second machine |
+| a rack loses power | another rack |
+| a datacenter floods | another datacenter |
+| someone runs `DELETE` | **a backup** |
+| a bad migration ships | **a backup** |
+| ransomware encrypts the volume | **an offline backup** |
+
+The top four are redundancy. The bottom three are not, and no amount of the top
+four helps with them. This table is the reason Part VI is not just "more
+copies".
+
+## HA is seconds, DR is hours {.smaller}
+
+<div class="beat">The cost</div>
+
+| | high availability | disaster recovery |
+|---|---|---|
+| the question | how fast does it come back? | how do we rebuild it? |
+| the clock | seconds | hours |
+| the mechanism | a replica, a lease | a backup, a restore |
+| tested by | a failover | a **restore** |
+| the cost | an idle second copy | a process nobody enjoys |
+
+They are not the same discipline, and a system can be excellent at one and
+hopeless at the other. Most teams are good at HA because it is automatic, and
+bad at DR because it is not.
+
+## An untested backup is not a backup {.smaller}
+
+<div class="beat">The claim</div>
+
+A backup is a hypothesis: *this file, restored, gives us a working system.*
+Until it has been restored, the hypothesis is untested, and backups fail in
+ways that are invisible until the moment they matter:
+
+- the dump ran, and wrote zero bytes
+- the restore works, and takes eleven hours
+- the restore works, and the application cannot read the old schema
+- the backup is in the same account as the thing it backs up
+
+> The only backup that exists is the one you have restored.
+
+# Part VI — The Whole Datacenter
+
+## A datacenter is a failure domain, not a backup {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-domains.svg)
+
+Failures nest. A copy across a boundary survives that boundary failing; a copy
+inside it does not. Two "datacenters" in the same building share a power feed,
+and are one domain.
+
+The question is never "do we have two?" It is **"which boundary does this copy
+actually cross?"** — and the answer is in the network diagram, not the config
+file.
+
+## Four postures, and a price list {.smaller}
+
+<div class="beat">The cost</div>
+
+![](figs/fig-postures.svg)
+
+There is no "best" row. Active-active is the most expensive and buys the
+smallest RTO, which is the right answer only if that RTO is worth the price.
+
+The trap is treating this as a maturity ladder and buying the top rung for a
+workload that could be down for an hour.
+
+## The two curves cross, and the crossing is the answer {.smaller}
+
+<div class="beat">The decision</div>
+
+![](figs/fig-cost-curve.svg)
+
+Redundancy gets cheaper as you tolerate a longer outage, and outages get more
+expensive as they get longer. The total has a minimum, and it is not at either
+end.
+
+**Where it falls depends on what an hour of downtime costs you.** That is a
+number this lecture does not have, and it is the only number that matters for
+this decision.
+
+## Active-active is a data problem, not a routing problem {.smaller}
+
+<div class="beat">The problem</div>
+
+Two live datacenters, both serving, is easy to *route* to and hard to *write*
+to. Both copies accept writes, and now you have Part 0 again, at a longer
+latency.
+
+| what you are choosing | the bill |
+|---|---|
+| one region takes all writes | a long way from the other's users |
+| both write, converge later | conflicts, or lost writes |
+| both write, wait for a quorum | a round trip across an ocean, on every commit |
+
+The routing problem is solved by anycast. The data problem is the same one
+from the NoSQL lecture, and it has not become easier at this scale.
+
+## The most likely disaster is your own deploy {.smaller}
+
+<div class="beat">The evidence</div>
+
+Rank the things that take a system down, by how often they happen:
+
+| rank | the cause |
+|---|---|
+| 1 | a bad deploy, a bad config change, a dropped table |
+| 2 | a dependency's outage |
+| 3 | a disk, a machine, a rack |
+| 4 | a flood, a fire, a region |
+
+Row 4 is the one the architecture diagrams are about, and it is the rarest.
+Rows 1 and 2 are what actually happens, and no amount of geographic redundancy
+helps with a bad migration that reaches every region in ninety seconds.
+
+> Design for the failure you will actually have.
+
+## Multi-AZ is a checkbox; a restore is a rehearsal {.smaller}
+
+<div class="beat">The turn</div>
+
+"Multi-AZ" is a property you can buy and never test. A restore is a thing you
+do, badly, the first time, under pressure.
+
+- the failover that has never run is a plan, not a capability
+- the restore that has never run takes longer than the RTO
+- the runbook nobody has read is a document, not a procedure
+
+**The redundancy you have is the one you have tested.** Everything else is a
+diagram.
+
+# Wrap
+
+## The ladder has no top {.smaller}
+
+<div class="beat">The claim</div>
+
+![](figs/fig-decisions.svg)
+
+Every level answers the same four questions, and no level answers them for
+good. The rung you are standing on is the one where you have decided *which*
+decision to trust.
+
+## Five things to remember {.smaller}
+
+<div class="beat">The claim</div>
+
+1. **Redundancy moves the single point of failure; it does not remove it.**
+   Name the thing you just made critical.
+2. **Two copies help only if they fail independently**, and only if you need
+   one rather than both.
+3. **A failover is not graceful.** A detector window loses requests; idempotency
+   is what makes a retry safe.
+4. **Replication copies the mistake.** Only a backup from before the mistake
+   can undo it.
+5. **State that must not fork goes where a commit point is.** The cluster is
+   for availability, not for truth.
+
+## Where this goes {.smaller}
+
+<div class="beat">The turn</div>
+
+- **Down:** the mechanisms are leases, quorums and logs. That is the consensus
+  lecture, and this deck used it without opening it.
+- **Sideways:** the NoSQL lecture asked where the commit point is. This one asks
+  how many copies of the answer you keep, and who may change it.
+- **Up:** multi-region and multi-provider are the same four questions at a
+  scale where the answers are commercial as well as technical.
+- **For the project:** one database with a tested restore beats two with a
+  diagram. Start there.

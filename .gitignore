@@ -5,6 +5,9 @@
 **/*.html
 **/*.quarto_ipynb
 
+# The deck Makefiles point XDG_CACHE_HOME here when ~/.cache is not writable
+**/.cache/
+
 # OS noise
 .DS_Store
 
