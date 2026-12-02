@@ -115,18 +115,51 @@ def model_checks():
 # Every literal the deck says out loud, and where it comes from. The figures
 # carry most of the numbers -- the prose deliberately carries few -- so this
 # list is short on purpose. Each entry is a claim, not a decoration.
-def deck_numbers():
+# The deck's numbers live in the figures, not the prose: a figure slide is
+# allowed a line of text and no more, so a number that matters is drawn. Each
+# entry is (figure, the string the picture must contain, the value model.py
+# computes). If the model changes and the picture does not, this fails.
+def figure_numbers():
     return [
-        ("3.6 seconds", "%.1fs" % M.master_down_interval()),
-        ("75%", "%.0f%%" % (M.modulo_moved() * 100)),
-        ("25%", "%.0f%%" % (M.ring_moved() * 100)),
-        ("six seconds", "%gs" % M.DETECT_WINDOW),
-        ("two seconds", "%gs" % M.DETECT_INTERVAL),
-        ("six links", "six links"),
-        ("twenty-one", "twenty-one"),
-        ("99.9%", "99.9%"),
-        ("ANY 1", "ANY 1"),
+        ("fig-vrrp.svg", "3.6s", "%.1fs" % M.master_down_interval()),
+        ("fig-vrrp.svg", "priority %d" % M.MASTER_PRIORITY,
+         "priority %d" % M.MASTER_PRIORITY),
+        ("fig-affinity.svg", "25% of the keys move",
+         "%.0f%% of the keys move" % (M.ring_moved() * 100)),
+        ("fig-affinity.svg", "not 75%",
+         "not %.0f%%" % (M.modulo_moved() * 100)),
+        ("fig-lost.svg", "keeps sending for 6s",
+         "keeps sending for %gs" % M.DETECT_WINDOW),
+        ("fig-lost.svg", "a check every 2s",
+         "a check every %gs" % M.DETECT_INTERVAL),
+        ("fig-mesh.svg", "4 nodes: 6 links",
+         "4 nodes: %d links" % M.mesh_edges(4)),
+        ("fig-mesh.svg", "7 nodes: 21 links",
+         "7 nodes: %d links" % M.mesh_edges(7)),
+        ("fig-mesh.svg", "10 nodes: 45 links",
+         "10 nodes: %d links" % M.mesh_edges(10)),
+        ("fig-independence.svg", "0.999 x 0.999 = 99.8001%",
+         "0.999 x 0.999 = %.4f%%" % (M.series_pair() * 100)),
+        ("fig-independence.svg", "1 - 0.001 x 0.001 = 99.9999%",
+         "1 - 0.001 x 0.001 = %.4f%%" % (M.parallel_pair() * 100)),
+        ("fig-independence.svg", "down for %s" % M.availability_table()[1][2],
+         "down for %s" % M.availability_table()[1][2]),
+        ("fig-sync.svg", "survives 2 down",
+         "survives %d down" % M.sync_tolerates(1)),
+        ("fig-sync.svg", "survives 1 down",
+         "survives %d down" % M.sync_tolerates(2)),
+        ("fig-sync.svg", "survives 0 down",
+         "survives %d down" % M.sync_tolerates(3)),
+        ("fig-promotion.svg", "ttl = %ds" % M.PATRONI_TTL,
+         "ttl = %ds" % M.PATRONI_TTL),
     ]
+
+
+def svg_text(path):
+    """All the text an SVG draws, as one whitespace-collapsed string."""
+    root = ET.parse(path).getroot()
+    parts = ["".join(e.itertext()) for e in root.iter(SVG_NS + "text")]
+    return " ".join(" ".join(parts).split())
 
 
 def deck_checks():
@@ -135,10 +168,17 @@ def deck_checks():
         return
     with open(QMD, encoding="utf-8") as f:
         text = f.read()
-    low = " ".join(text.lower().split())
 
-    for said, computed in deck_numbers():
-        check("deck says %r" % said, said.lower() in low)
+    for name, want, computed in figure_numbers():
+        path = os.path.join(HERE, name)
+        if not os.path.exists(path):
+            check("figure %s exists" % name, False, path)
+            continue
+        drawn = svg_text(path)
+        check("%s draws %r" % (name.replace("fig-", "").replace(".svg", ""),
+                               want),
+              want in drawn and want == computed,
+              "" if want in drawn else "not found in the picture")
 
     refs = sorted(set(re.findall(r"!\[\]\((figs/[^)]+)\)", text)))
     check("deck references figures", bool(refs), "%d references" % len(refs))

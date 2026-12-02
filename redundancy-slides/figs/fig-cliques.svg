@@ -30,6 +30,6 @@
 <text x="680.0" y="284.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#4b5563">and so does this one</text>
 <rect x="40.0" y="348.0" width="800.0" height="58.0" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2"/>
 <rect x="40.0" y="348.0" width="5.0" height="58.0" rx="2" fill="#0f766e" stroke="#0f766e" stroke-width="0"/>
-<text x="58.0" y="368.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">A mesh cannot be cut in half and still be a mesh. Both halves see a healthy cluster of three, neither can see</text>
-<text x="58.0" y="389.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">the other, and the global names each side holds are not the same names.</text>
+<text x="58.0" y="368.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">A mesh cannot be cut in half and still be a mesh. Both halves see a healthy cluster of three, neither</text>
+<text x="58.0" y="389.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">can see the other, and the global names each side holds are not the same names.</text>
 </svg>

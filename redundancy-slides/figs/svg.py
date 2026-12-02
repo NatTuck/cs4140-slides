@@ -53,29 +53,40 @@ DEFS = "".join(
     '<path d="M0,0 L10,5 L0,10 z" fill="%s"/></marker>' % (c.lstrip("#"), c)
     for c in (INK, TEAL, AMBER, RED, BLUE, GRAY, MID, GREEN, VIOLET))
 
-# Advance widths as a fraction of the font size, for DejaVu Sans.
-_W = {}
-for _c in "ijl.,:;'|![]()":
-    _W[_c] = 0.30
-for _c in "fjrt-":
-    _W[_c] = 0.38
-for _c in "abcdeghknopqsuvxyz":
-    _W[_c] = 0.55
-for _c in "0123456789":
-    _W[_c] = 0.60
-for _c in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
-    _W[_c] = 0.68
-for _c in "mwMW@%":
-    _W[_c] = 0.86
-for _c in " /\\":
-    _W[_c] = 0.32
-_W["—"] = 0.95
-_W["·"] = 0.32
-_W["→"] = 0.80
-_W["×"] = 0.60
-_W["≥"] = 0.66
-_W["≠"] = 0.66
-_W["∩"] = 0.66
+# Advance widths as a fraction of the font size, measured from DejaVuSans.ttf
+# with PIL rather than estimated by eye. The hand-written table this replaces
+# was 6-7.5% narrow, which is enough for a caption to wrap wider than the box
+# it is drawn into and spill out of the rounded rectangle -- invisible to a
+# check that uses the same table to decide whether the text fits.
+_W = {
+    ' ': 0.3179, '!': 0.4009, '"': 0.4600, '#': 0.8379,
+    '$': 0.6362, '%': 0.9502, '&': 0.7798, "'": 0.2749,
+    '(': 0.3902, ')': 0.3902, '*': 0.5000, '+': 0.8379,
+    ',': 0.3179, '-': 0.3609, '.': 0.3179, '/': 0.3370,
+    '0': 0.6362, '1': 0.6362, '2': 0.6362, '3': 0.6362,
+    '4': 0.6362, '5': 0.6362, '6': 0.6362, '7': 0.6362,
+    '8': 0.6362, '9': 0.6362, ':': 0.3370, ';': 0.3370,
+    '<': 0.8379, '=': 0.8379, '>': 0.8379, '?': 0.5308,
+    '@': 1.0000, 'A': 0.6841, 'B': 0.6860, 'C': 0.6983,
+    'D': 0.7700, 'E': 0.6319, 'F': 0.5752, 'G': 0.7749,
+    'H': 0.7520, 'I': 0.2949, 'J': 0.2949, 'K': 0.6558,
+    'L': 0.5571, 'M': 0.8628, 'N': 0.7480, 'O': 0.7871,
+    'P': 0.6030, 'Q': 0.7871, 'R': 0.6948, 'S': 0.6348,
+    'T': 0.6109, 'U': 0.7320, 'V': 0.6841, 'W': 0.9888,
+    'X': 0.6851, 'Y': 0.6109, 'Z': 0.6851, '[': 0.3902,
+    '\\': 0.3370, ']': 0.3902, '^': 0.8379, '_': 0.5000,
+    '`': 0.5000, 'a': 0.6128, 'b': 0.6348, 'c': 0.5498,
+    'd': 0.6348, 'e': 0.6152, 'f': 0.3520, 'g': 0.6348,
+    'h': 0.6338, 'i': 0.2778, 'j': 0.2778, 'k': 0.5791,
+    'l': 0.2778, 'm': 0.9741, 'n': 0.6338, 'o': 0.6118,
+    'p': 0.6348, 'q': 0.6348, 'r': 0.4112, 's': 0.5210,
+    't': 0.3921, 'u': 0.6338, 'v': 0.5918, 'w': 0.8179,
+    'x': 0.5918, 'y': 0.5918, 'z': 0.5249, '{': 0.6362,
+    '|': 0.3370, '}': 0.6362, '~': 0.8379, '—': 1.0000,
+    '–': 0.5000, '·': 0.3179, '→': 0.8379, '×': 0.8379,
+    '≥': 0.8379, '≠': 0.8379, '∩': 0.7320, '≤': 0.8379,
+    '±': 0.8379, '°': 0.5000, '•': 0.5898,
+}
 
 
 def tw(s, size, bold=False, mono=False):
@@ -240,6 +251,14 @@ def caption(fig, x, y, w, text, size=15, tone=TEAL, h=None):
     """The one line under a figure that says what it shows."""
     lines = wrap(text, size, w - 34)
     h = h or 16 + len(lines) * (size + 6)
+    # A caption is drawn last, so nothing after it would catch a caption that
+    # hangs off the bottom of the canvas. This is the one place the box is
+    # placed by hand, so it is checked here rather than left to the eye.
+    if y + h > fig.h:
+        raise SystemExit(
+            "%s: caption runs %.1fpt past the bottom of the canvas "
+            "(canvas %d, caption ends at %.1f) -- raise Fig height or move "
+            "the caption up" % (fig.name, y + h - fig.h, fig.h, y + h))
     fig.rect(x, y, w, h, TEAL_PALE, tone, 1.2, rx=6)
     fig.rect(x, y, 5, h, tone, tone, 0, rx=2)
     for k, line in enumerate(lines):

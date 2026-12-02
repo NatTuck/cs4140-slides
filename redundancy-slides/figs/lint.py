@@ -23,7 +23,41 @@ QMD = os.path.join(DECK, "index.qmd")
 BEATS = {"the claim", "the problem", "the mechanism", "the cost",
          "the evidence", "the decision", "the turn"}
 
+# How many words of prose a slide may carry alongside a figure. Above this,
+# reveal shrinks the image to make room and the diagram stops being readable.
+MAX_FIGURE_WORDS = 40
+
 failures = []
+
+
+def figure_slides(lines):
+    """(title, figure, prose_words) for every slide that shows a figure.
+
+    Prose means anything that is not the beat label, the image itself, or a
+    heading. Table rows count: a table is content competing for the same
+    space as the picture.
+    """
+    out = []
+    cur = None
+    for l in lines:
+        if l.startswith("## ") or l.startswith("# "):
+            if cur:
+                out.append(cur)
+            cur = [l.lstrip("# ").strip(), None, 0]
+        elif cur is not None:
+            s = l.strip()
+            if not s:
+                continue
+            m = re.search(r"figs/(fig-[a-z0-9\-]+\.svg)", s)
+            if m:
+                cur[1] = m.group(1)
+                continue
+            if s.startswith('<div class="beat">'):
+                continue
+            cur[2] += len(s.split())
+    if cur:
+        out.append(cur)
+    return [x for x in out if x[1]]
 
 
 def check(label, cond, detail=""):
@@ -74,6 +108,14 @@ def main():
 
     bare = [s for s in slides if not s.rstrip().endswith("{.smaller}")]
     check("every slide is {.smaller}", not bare, str(bare[:3]))
+
+    # A figure slide has room for a picture or a paragraph, not both. The
+    # figure is drawn to fill the slide; prose in front of it makes reveal
+    # shrink the image to fit, which is how a deck ends up with a diagram
+    # nobody can read. The budget is deliberately small.
+    heavy = [(t, f, n) for t, f, n in figure_slides(lines) if n > MAX_FIGURE_WORDS]
+    detail = "; ".join("%s: %d words" % (t[:34], n) for t, f, n in heavy[:4])
+    check("figure slides carry a line, not a paragraph", not heavy, detail)
 
     # the opening slide of the deck carries the one-sentence thesis
     check("the deck opens with the ladder figure",

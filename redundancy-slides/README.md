@@ -18,9 +18,14 @@ disappointment.
   and `.steps` rules otherwise.
 - `assets/fonts/` + `assets/fonts.css` — the bundled fonts, copied from the
   NoSQL deck, so the deck needs no network.
-- `figs/svg.py` — **unchanged from the NoSQL deck.** Drawing primitives, a
-  text-width estimator, and the layout asserts (`fit()`, `region()`) that
-  refuse to save a figure whose text overflows or whose boxes overlap.
+- `figs/svg.py` — drawing primitives, a text-width estimator, and the layout
+  asserts (`fit()`, `region()`) that refuse to save a figure whose text
+  overflows or whose boxes overlap. **This is the one file that has diverged
+  from the NoSQL deck's copy**, for two reasons found by looking at the
+  output: the hand-written advance-width table was 6–7.5% narrow, so captions
+  wrapped wider than the box drawn round them, and `caption()` now refuses to
+  place a box that runs off the bottom of the canvas. Both fixes are worth
+  porting back.
 - `figs/model.py` — every value the figures draw and the deck quotes.
 - `figs/makefigs.py` — all 17 SVGs.
 - `figs/check.py` — `make check-figs`: recomputes the arithmetic, checks every
@@ -139,16 +144,36 @@ variable that controls this; it has no effect on the sass cache.
 
 ## How the figures were checked
 
-Nobody has looked at them yet. What has been checked instead:
+They have now been looked at, and looking found things the checks could not.
+
+Mechanical checks, which run on every `make check`:
 
 - `svg.Fig._check` refuses to save a figure whose text overruns its box or
   whose registered regions overlap.
-- `check.py` parses each saved SVG, recomputes every label's box from the same
-  advance-width estimate, and fails if two labels overlap by more than 2pt in
+- `caption()` refuses a caption box that runs off the bottom of the canvas.
+  This caught three figures hanging 2–14pt past the edge.
+- `check.py` parses each saved SVG, recomputes every label's box from the
+  advance-width table, and fails if two labels overlap by more than 2pt in
   both axes.
-- Every literal the prose asserts is compared against `model.py`, so a figure
-  and a sentence cannot disagree.
+- Every number a figure draws is compared against `model.py`, so a picture and
+  the model cannot disagree. The deck's numbers live in the figures now, so
+  these assertions are what keeps a slide honest.
+- `lint.py` fails any figure slide carrying more than 40 words of prose.
 
-That is not the same as looking. It cannot tell you that a diagram is
-*confusing*, only that it is not *colliding*. **One visual pass by a human is
-still owed**, exactly as it is for the NoSQL deck.
+A visual pass (rasterise each SVG with `convert`, then read it) found what
+none of the above can:
+
+| found | fixed |
+|---|---|
+| every caption overran its rounded box | the advance-width table was 6–7.5% narrow; replaced with values measured from `DejaVuSans.ttf` |
+| three captions hung past the canvas bottom | canvas heights raised, and `caption()` now asserts it |
+| the decisions grid's headers were centred over left-aligned cells, so each header labelled the column before it | headers left-aligned on the cell edge |
+| that grid showed four levels while claiming "every level" | all five shown |
+| its row backgrounds were too narrow, so the last column ran onto white | rows span the full grid |
+| the cost chart's curve labels were drawn **on** the curves | labels moved to the curve ends, outside the plot |
+| the affinity ring's centre text sat on the `s2` node | moved above the ring's centre line |
+
+The lesson worth keeping: the mechanical checks only ever compare text against
+text. A label on top of a *line*, a *circle*, or a *table row* is invisible to
+them, and three of the seven defects above were exactly that.
+

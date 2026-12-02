@@ -80,7 +80,7 @@ def fig_lb():
 # ==================================================== 2. the ladder
 
 def fig_ladder():
-    f = Fig(1000, 460, "fig-ladder.svg")
+    f = Fig(1000, 474, "fig-ladder.svg")
     widths = [120, 190, 260, 330, 400]
 
     f.txt(80, 46, "what you added", 10, "start", GRAY, bold=True)
@@ -309,8 +309,11 @@ def fig_affinity():
                  TEAL, 1.3)
         f.txt(cx + 62 * math.cos(a), cy - 62 * math.sin(a) + 4, name, 10,
               "middle", TEAL, bold=True)
-    f.txt(cx, cy - 2, "add a node", 10, "middle", MID)
-    f.txt(cx, cy + 18, "and one arc moves", 10, "middle", TEAL, bold=True)
+    # The caption text sits above the ring's centre line: at the centre it
+    # ran into the s2 node, which is a shape and so invisible to the
+    # text-against-text collision check.
+    f.txt(cx, cy - 24, "add a node", 10, "middle", MID)
+    f.txt(cx, cy - 6, "and one arc moves", 10, "middle", TEAL, bold=True)
     f.txt(cx, cy + r + 34, "%.0f%% of the keys move" % (M.ring_moved() * 100),
           11, "middle", TEAL, bold=True)
     f.txt(cx, cy + r + 54, "not %.0f%%" % (M.modulo_moved() * 100), 11,
@@ -421,7 +424,7 @@ def fig_log():
 # ======================================================== 10. the dial
 
 def fig_sync():
-    f = Fig(940, 450, "fig-sync.svg")
+    f = Fig(940, 468, "fig-sync.svg")
     f.txt(40, 44, "synchronous_standby_names = 'ANY k (s1, s2, s3)'", 12,
           "start", INK, bold=True)
 
@@ -568,7 +571,7 @@ def fig_domains():
 # ====================================================== 14. the postures
 
 def fig_postures():
-    f = Fig(940, 440, "fig-postures.svg")
+    f = Fig(940, 452, "fig-postures.svg")
     f.txt(40, 44, "four postures, and they are a price list", 13, "start",
           INK, bold=True)
     f.txt(40, 66, "RTO: how long until it serves again.   RPO: how much data "
@@ -599,15 +602,18 @@ def fig_postures():
 
 def fig_cost_curve():
     f = Fig(900, 450, "fig-cost-curve.svg")
-    x0, y0, x1, y1 = 130, 90, 830, 330
+    # The plot stops short of the right edge so each curve can be labelled at
+    # its own end, outside the data area. Labelling inside the plot put text
+    # on top of a curve, which the text-collision check cannot see.
+    x0, y0, x1, y1 = 120, 96, 690, 330
 
     f.line(x0, y1, x1, y1, INK, 1.6)
     f.line(x0, y0, x0, y1, INK, 1.6)
-    f.txt(60, 210, "cost", 11, "middle", MID)
-    f.txt(480, 362, "RTO: how long the recovery takes", 11, "middle", MID)
+    f.txt(56, 214, "cost", 11, "middle", MID)
+    f.txt(405, 366, "RTO: how long the recovery takes", 11, "middle", MID)
     f.txt(x0 - 8, y1 + 16, "fast", 9, "end", GRAY)
     f.txt(x1, y1 + 16, "slow", 9, "end", GRAY)
-    f.txt(60, 92, "both axes logarithmic", 9, "middle", GRAY)
+    f.txt(40, 80, "both axes logarithmic", 9, "start", GRAY)
 
     t_lo, t_hi = 0.05, 12.0
 
@@ -626,16 +632,20 @@ def fig_cost_curve():
             pts.append((px(t), py(fn(t))))
         f.path("M " + " L ".join("%.1f %.1f" % p for p in pts), "none", color, w)
 
-    f.txt(190, 132, "what redundancy costs", 11, "start", TEAL, bold=True)
-    f.txt(690, 262, "what an outage costs", 11, "start", AMBER, bold=True)
+    # Each label sits just past its own curve's end, where nothing else is
+    # drawn.
+    f.txt(x1 + 12, py(M.infra_cost(t_hi)) + 4, "what redundancy", 11, "start",
+          TEAL, bold=True)
+    f.txt(x1 + 12, py(M.infra_cost(t_hi)) + 20, "costs", 11, "start", TEAL,
+          bold=True)
+    f.txt(x1 + 12, py(M.loss_cost(t_hi)) - 4, "what an outage", 11, "start",
+          AMBER, bold=True)
+    f.txt(x1 + 12, py(M.loss_cost(t_hi)) + 12, "costs", 11, "start", AMBER,
+          bold=True)
 
     c = M.crossing()
-    f.line(px(c), y1, px(c), py(M.total_cost(c)), RULE, 1.2, "4,4")
+    f.line(px(c), y1, px(c), py(M.infra_cost(c)), RULE, 1.2, "4,4")
     f.circle(px(c), py(M.infra_cost(c)), 6, WHITE, INK, 2)
-    f.txt(px(c) + 14, py(M.infra_cost(c)) - 14, "the crossing", 11, "start",
-          INK, bold=True)
-    f.txt(px(c) + 14, py(M.total_cost(c)) + 4, "where the two are equal", 10,
-          "start", MID)
 
     caption(f, 40, 388, 820,
             "The curves cross, and the shape of that is the argument. Where it "
@@ -647,28 +657,33 @@ def fig_cost_curve():
 # ===================================================== 16. the decisions
 
 def fig_decisions():
-    f = Fig(1020, 540, "fig-decisions.svg")
-    x0, cw = 180, 205
-    heads = ["two servers", "the thing in front", "two databases",
-             "two datacenters"]
+    f = Fig(1060, 404, "fig-decisions.svg")
+    x0, cw = 168, 172
+    heads = ["one server", "two servers", "the thing in front",
+             "two databases", "two datacenters"]
 
     f.txt(40, 52, "the same four questions, at every level", 12, "start", INK,
           bold=True)
 
+    # Headers are left-aligned on the same x as the cell text. Centring them
+    # over the column makes each header look like it belongs to the column on
+    # its left, because the cells below start at the left edge.
     for j, h in enumerate(heads):
-        f.txt(x0 + j * cw + cw / 2, 80, h, 11, "middle", TEAL, bold=True)
+        f.txt(x0 + j * cw + 10, 80, h, 10, "start", TEAL, bold=True)
 
     for i, (q, cells) in enumerate(M.DECISIONS):
-        y = 92 + i * 96
-        f.rect(34, y, 40 + cw * 4 + 6, 88, PALE if i % 2 == 0 else WHITE,
-               RULE, 1.1, rx=5)
-        f.txt(48, y + 30, q, 13, "start", INK, bold=True)
-        for j, cell in enumerate(cells[1:]):
+        y = 92 + i * 70
+        # The row spans the full grid, headers included, so the last column's
+        # text stays on the tinted background instead of running onto white.
+        f.rect(34, y, x0 + cw * 5 + 6 - 34, 58,
+               PALE if i % 2 == 0 else WHITE, RULE, 1.1, rx=5)
+        f.txt(48, y + 24, q, 13, "start", INK, bold=True)
+        for j, cell in enumerate(cells):
             cx = x0 + j * cw
-            f.para(cx + 10, y + 26, cw - 22, cell, 10.5, MID, lead=1.25,
-                   box=(cx + 6, y + 6, cw - 14, 78))
+            f.para(cx + 10, y + 22, cw - 22, cell, 10, MID, lead=1.2,
+                   box=(cx + 6, y + 5, cw - 14, 50))
 
-    f.txt(40, 500, "every level answers all four, and no level answers them "
+    f.txt(40, 380, "every level answers all four, and no level answers them "
                    "for good", 11, "start", MID)
     save(f)
 

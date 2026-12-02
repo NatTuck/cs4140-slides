@@ -51,10 +51,6 @@ the deck is all five levels of it at once.
 
 ![](figs/fig-independence.svg)
 
-Two servers in parallel is better than one. The same two servers behind one
-load balancer is a *series* circuit, and two 99.9% parts in series are worse
-than one.
-
 > Redundancy is a property of the failure, not of the count.
 
 ## Two words borrowed from the last lecture {.smaller}
@@ -78,12 +74,8 @@ is a *decision*, and that two of them is not twice as good.
 
 ![](figs/fig-lb.svg)
 
-The cheapest redundancy there is, and the only level where the fix is this
-small: run a second copy, point one address at both, and let the load balancer
-choose.
-
-Nothing about the application changes. That is the whole appeal, and it is
-also why the next two slides are about what did *not* get fixed.
+> Nothing about the application changes. That is the appeal, and it is also
+> what the next two slides are about.
 
 ## "Stateless" means the state has somewhere else to be {.smaller}
 
@@ -109,17 +101,7 @@ special — and the special one is a single point of failure.
 
 ![](figs/fig-lost.svg)
 
-The health check is a detector, and a detector takes time to be sure. Three
-failures two seconds apart is six seconds in which the load balancer is still
-sending to a dead server.
-
-Those requests are gone. The system recovers; the *requests* do not.
-
-> A failover is seamless only if the client retries — which means the request
-> has to be safe to retry.
-
-That is why idempotency keys exist, and why a `POST` that charges a card needs
-one before it can be retried by anything.
+> The system recovers. The requests in that window do not.
 
 ## And now the load balancer is the single point of failure {.smaller}
 
@@ -157,13 +139,7 @@ All three work. All three fail differently.
 
 ![](figs/fig-vrrp.svg)
 
-The master sends an advert every second. The backup hears silence for
-`3 × advert + skew` and takes the address. On a one-second advert that is
-**3.6 seconds** — faster than a health check, and entirely automatic.
-
-The catch is in the third panel. Both machines are healthy. Both believe they
-own the address. **The protocol cannot distinguish "the master is dead" from
-"the network between us is dead",** and it is not asked to.
+> VRRP cannot tell "the master is dead" from "the network between us is dead".
 
 ## The heartbeat link is the new single point of failure {.smaller}
 
@@ -186,32 +162,14 @@ loser — which is the same problem the database will have, two parts from now.
 
 ![](figs/fig-anycast.svg)
 
-Announce the same address from two places and the network delivers each client
-to the nearest one. Withdraw an announcement and traffic moves — no election, no
-heartbeat, no two-masters window.
-
-That is a genuinely different failure model, and it buys a lot. It also moves
-the failure into a place you cannot see:
-
-- a BGP session is a *route*, not a health check; it can be up while the
-  service behind it is dead
-- a connection in flight can be re-routed to a different datacenter, and the
-  new one has never heard of that session
-- "nearest" is a property of the network, not of the data, so anycast does
-  nothing about *which copy is correct*
+> The routing table is now the decision — and a route is not a health check.
+> It can be up while the service behind it is dead.
 
 ## Affinity is a promise you cannot keep {.smaller}
 
 <div class="beat">The cost</div>
 
 ![](figs/fig-affinity.svg)
-
-If a request has to reach the same server twice, you have made the server
-stateful again. The question is only how badly the mapping breaks.
-
-Modulo hashing re-maps **75%** of the keys when you go from three servers to
-four. A hash ring moves **25%**. Neither survives the server *dying* — the keys
-it owned still have to go somewhere.
 
 > Sticky sessions are a cache of a decision that can be revoked at any time.
 
@@ -251,12 +209,7 @@ cluster anyway.
 
 ![](figs/fig-mesh.svg)
 
-Connect two nodes and the mesh keeps itself full: every node ends up connected
-to every other. That is a **failure detector** — every node learns who is
-alive — and it is very good at that job.
-
-It is not replication. Four nodes is six links; seven is twenty-one. The
-links tell you *who is up*. Nothing in the mesh says *what the value is*.
+> A mesh tells you who is alive. It says nothing about what the value is.
 
 ## A global name is a distributed decision {.smaller}
 
@@ -264,18 +217,7 @@ links tell you *who is up*. Nothing in the mesh says *what the value is*.
 
 ![](figs/fig-cliques.svg)
 
-A mesh cannot be cut in half and still be a mesh. When the link drops, both
-halves see a healthy cluster, and `:global` on each side holds names the other
-cannot see.
-
-Modern OTP does not pretend otherwise: it *disconnects* the minority rather
-than leaving two overlapping views, so the names on the losing side simply
-disappear.
-
 > A global name is a decision made by a quorum you cannot see from here.
-
-That is fine for a cache key or a job lock. It is not fine for anything you
-would be upset to lose.
 
 ## State that must not fork goes to the database {.smaller}
 
@@ -331,14 +273,7 @@ balance.
 
 ![](figs/fig-log.svg)
 
-A standby replays the primary's write-ahead log. Because the log is a *total
-order of writes*, the standby is a prefix of the primary by construction.
-
-That is what makes promotion possible at all: the replica is not "similar", it
-is the same sequence of decisions, caught up to some point.
-
-Copying tables instead would be copying an answer with no record of how it was
-reached — and no way to know whether the copy is consistent.
+> The standby is not "similar". It is the same decisions, caught up to a point.
 
 ## Synchronous is a dial with an availability price {.smaller}
 
@@ -346,17 +281,7 @@ reached — and no way to know whether the copy is consistent.
 
 ![](figs/fig-sync.svg)
 
-`synchronous_standby_names = 'ANY 1 (a, b, c)'` means each commit waits for one
-of three replicas to confirm. It survives two being down.
-
-| setting | a commit waits for | you survive |
-|---|---|---|
-| `ANY 1` | one replica | two down |
-| `ANY 2` | two replicas | one down |
-| all three | every replica | **nothing** |
-
-Turn the dial up and a dead replica stops every write. That is not a bug — it
-is the price of not losing a commit, and it is paid in availability.
+> The dial is per commit. Turn it up and a dead replica stops every write.
 
 ## Asynchronous is an RPO you must write down {.smaller}
 
@@ -381,18 +306,8 @@ who owns the data.
 
 ![](figs/fig-promotion.svg)
 
-The replica cannot simply notice the primary is gone and take over, because
-"gone" and "slow" look identical from here. Something with a longer memory has
-to decide.
-
-| the authority | what it is |
-|---|---|
-| a lock with a TTL | whoever holds it is the primary |
-| a consensus group | a majority agrees on who holds it |
-| a person | a runbook, and a phone call |
-
-All three are the same shape: **a lease that expires**. The failover waits for
-the lease, not for the network.
+> "Gone" and "slow" look identical from here, so something with a longer
+> memory has to decide — and every authority is a lease that expires.
 
 ## Automation moves the decision, it does not remove it {.smaller}
 
@@ -416,14 +331,6 @@ Now the decision lives in the DCS. Which means:
 <div class="beat">The claim</div>
 
 ![](figs/fig-mistake.svg)
-
-Replication copies **every write**, including the one that was a mistake. A
-`DELETE` reaches all three replicas in about a second, and now all three are
-wrong, consistently and durably.
-
-A backup is a copy from *before*. It is the only thing here that can answer
-"what did this look like an hour ago", and no amount of replication will ever
-give you that.
 
 > Replication protects you from a *failure*. A backup protects you from a
 > *decision*.
@@ -485,13 +392,8 @@ ways that are invisible until the moment they matter:
 
 ![](figs/fig-domains.svg)
 
-Failures nest. A copy across a boundary survives that boundary failing; a copy
-inside it does not. Two "datacenters" in the same building share a power feed,
-and are one domain.
-
-The question is never "do we have two?" It is **"which boundary does this copy
-actually cross?"** — and the answer is in the network diagram, not the config
-file.
+> The question is never "do we have two?" It is "which boundary does this copy
+> actually cross?"
 
 ## Four postures, and a price list {.smaller}
 
@@ -499,11 +401,8 @@ file.
 
 ![](figs/fig-postures.svg)
 
-There is no "best" row. Active-active is the most expensive and buys the
-smallest RTO, which is the right answer only if that RTO is worth the price.
-
-The trap is treating this as a maturity ladder and buying the top rung for a
-workload that could be down for an hour.
+> There is no best row. The trap is treating this as a maturity ladder and
+> buying the top rung for a workload that could be down for an hour.
 
 ## The two curves cross, and the crossing is the answer {.smaller}
 
@@ -511,13 +410,8 @@ workload that could be down for an hour.
 
 ![](figs/fig-cost-curve.svg)
 
-Redundancy gets cheaper as you tolerate a longer outage, and outages get more
-expensive as they get longer. The total has a minimum, and it is not at either
-end.
-
-**Where it falls depends on what an hour of downtime costs you.** That is a
-number this lecture does not have, and it is the only number that matters for
-this decision.
+> The total has a minimum, and it is not at either end. Where it falls depends
+> on what an hour of downtime costs you — a number this lecture does not have.
 
 ## Active-active is a data problem, not a routing problem {.smaller}
 

@@ -1,0 +1,42 @@
+diff --git a/_quarto.yml b/_quarto.yml
+index 8834e2a..1703348 100644
+--- a/_quarto.yml
++++ b/_quarto.yml
+@@ -4,6 +4,7 @@ project:
+   render:
+     - "index.qmd"
+     - "nosql-slides/index.qmd"
++    - "redundancy-slides/index.qmd"
+   resources:
+     - "**/assets/**"
+ 
+@@ -13,9 +14,12 @@ website:
+     left:
+       - href: index.qmd
+         text: Home
+-      - text: NoSQL
++      - text: Lectures
+         menu:
+-          - nosql-slides/index.qmd
++          - text: One Commit Point (NoSQL)
++            href: nosql-slides/index.qmd
++          - text: The Second Copy (redundancy)
++            href: redundancy-slides/index.qmd
+   search: true
+ 
+ format:
+diff --git a/index.qmd b/index.qmd
+index de055fe..ff33bb7 100644
+--- a/index.qmd
++++ b/index.qmd
+@@ -10,3 +10,10 @@ Lecture slides for CS 4140 — Software Engineering.
+   the ACID transaction assumes a single commit point, a single commit point does
+   not survive multiple writers across machines, and every system in the lecture
+   is a position on where that point goes and who pays for it.
++
++## Reliability
++
++- [The Second Copy](redundancy-slides/index.qmd) — one lecture on redundancy,
++  from a second web server to a second datacenter. Each copy does not remove
++  the single point of failure; it moves the decision up one level, onto the
++  load balancer, the address, the promotion, or the write topology.
