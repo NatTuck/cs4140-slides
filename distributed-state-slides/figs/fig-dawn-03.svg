@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+<defs><marker id="arw_111827" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker><marker id="arw_0f766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker><marker id="arw_b45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="arw_b91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="arw_1d4ed8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="arw_6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="arw_4b5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker><marker id="arw_15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="arw_6d28d9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker><marker id="arw_8a1c5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a1c5c"/></marker></defs>
+<rect width="960" height="640" fill="#ffffff"/>
+<line x1="160.0" y1="150.0" x2="800.0" y2="150.0" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 7"/>
+<line x1="160.0" y1="150.0" x2="160.0" y2="470.0" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 7"/>
+<line x1="800.0" y1="150.0" x2="800.0" y2="470.0" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 7"/>
+<line x1="160.0" y1="470.0" x2="800.0" y2="470.0" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 7"/>
+<circle cx="480.0" cy="300.0" r="122.0" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="596.0" y1="300.0" x2="608.0" y2="300.0" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="580.5" y1="242.0" x2="590.9" y2="236.0" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="538.0" y1="199.5" x2="544.0" y2="189.1" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="480.0" y1="184.0" x2="480.0" y2="172.0" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="422.0" y1="199.5" x2="416.0" y2="189.1" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="379.5" y1="242.0" x2="369.1" y2="236.0" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="364.0" y1="300.0" x2="352.0" y2="300.0" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="379.5" y1="358.0" x2="369.1" y2="364.0" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="422.0" y1="400.5" x2="416.0" y2="410.9" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="480.0" y1="416.0" x2="480.0" y2="428.0" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="538.0" y1="400.5" x2="544.0" y2="410.9" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="580.5" y1="358.0" x2="590.9" y2="364.0" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 110.0 138.0 L 126.0 112.0 L 142.0 138.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 122.5 138.0 L 126.0 124.5 L 129.5 138.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="110.0" y1="138.0" x2="104.9" y2="140.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="142.0" y1="138.0" x2="147.1" y2="140.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 178.0 138.0 L 194.0 112.0 L 210.0 138.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 190.5 138.0 L 194.0 124.5 L 197.5 138.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="178.0" y1="138.0" x2="172.9" y2="140.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="210.0" y1="138.0" x2="215.1" y2="140.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 134.0 150.0 L 160.0 108.0 L 186.0 150.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 154.3 150.0 L 160.0 128.2 L 165.7 150.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="134.0" y1="150.0" x2="125.7" y2="152.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="186.0" y1="150.0" x2="194.3" y2="152.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="216.0" y1="162.0" x2="216.0" y2="96.0" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 216.0 96.0 L 238.7 105.7 L 216.0 115.4 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.8"/>
+<text x="216.0" y="88.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13.0" fill="#8a1c5c" font-weight="700">1</text>
+<text x="160.0" y="172.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#4b5563">10,000 men</text>
+<path d="M 750.0 138.0 L 766.0 112.0 L 782.0 138.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 762.5 138.0 L 766.0 124.5 L 769.5 138.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="750.0" y1="138.0" x2="744.9" y2="140.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="782.0" y1="138.0" x2="787.1" y2="140.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 818.0 138.0 L 834.0 112.0 L 850.0 138.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 830.5 138.0 L 834.0 124.5 L 837.5 138.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="818.0" y1="138.0" x2="812.9" y2="140.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="850.0" y1="138.0" x2="855.1" y2="140.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 774.0 150.0 L 800.0 108.0 L 826.0 150.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 794.3 150.0 L 800.0 128.2 L 805.7 150.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="774.0" y1="150.0" x2="765.7" y2="152.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="826.0" y1="150.0" x2="834.3" y2="152.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="856.0" y1="162.0" x2="856.0" y2="96.0" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 856.0 96.0 L 878.7 105.7 L 856.0 115.4 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.8"/>
+<text x="856.0" y="88.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13.0" fill="#8a1c5c" font-weight="700">2</text>
+<text x="800.0" y="172.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#4b5563">10,000 men</text>
+<path d="M 110.0 458.0 L 126.0 432.0 L 142.0 458.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 122.5 458.0 L 126.0 444.5 L 129.5 458.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="110.0" y1="458.0" x2="104.9" y2="460.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="142.0" y1="458.0" x2="147.1" y2="460.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 178.0 458.0 L 194.0 432.0 L 210.0 458.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 190.5 458.0 L 194.0 444.5 L 197.5 458.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="178.0" y1="458.0" x2="172.9" y2="460.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="210.0" y1="458.0" x2="215.1" y2="460.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 134.0 470.0 L 160.0 428.0 L 186.0 470.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 154.3 470.0 L 160.0 448.2 L 165.7 470.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="134.0" y1="470.0" x2="125.7" y2="472.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="186.0" y1="470.0" x2="194.3" y2="472.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="216.0" y1="482.0" x2="216.0" y2="416.0" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 216.0 416.0 L 238.7 425.7 L 216.0 435.4 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.8"/>
+<text x="216.0" y="408.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13.0" fill="#8a1c5c" font-weight="700">3</text>
+<text x="160.0" y="492.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#4b5563">10,000 men</text>
+<path d="M 750.0 458.0 L 766.0 432.0 L 782.0 458.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 762.5 458.0 L 766.0 444.5 L 769.5 458.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="750.0" y1="458.0" x2="744.9" y2="460.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="782.0" y1="458.0" x2="787.1" y2="460.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 818.0 458.0 L 834.0 432.0 L 850.0 458.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 830.5 458.0 L 834.0 444.5 L 837.5 458.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="818.0" y1="458.0" x2="812.9" y2="460.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="850.0" y1="458.0" x2="855.1" y2="460.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 774.0 470.0 L 800.0 428.0 L 826.0 470.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 794.3 470.0 L 800.0 448.2 L 805.7 470.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="774.0" y1="470.0" x2="765.7" y2="472.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="826.0" y1="470.0" x2="834.3" y2="472.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="856.0" y1="482.0" x2="856.0" y2="416.0" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 856.0 416.0 L 878.7 425.7 L 856.0 435.4 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.8"/>
+<text x="856.0" y="408.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13.0" fill="#8a1c5c" font-weight="700">4</text>
+<text x="800.0" y="492.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#4b5563">10,000 men</text>
+<path d="M 418.0 316.0 L 437.0 286.0 L 456.0 316.0 Z" fill="#fff7ed" stroke="#b45309" stroke-width="1.3"/>
+<path d="M 432.8 316.0 L 437.0 300.4 L 441.2 316.0 Z" fill="#b45309" stroke="none" stroke-width="0.8"/>
+<line x1="418.0" y1="316.0" x2="411.9" y2="318.0" stroke="#b45309" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="456.0" y1="316.0" x2="462.1" y2="318.0" stroke="#b45309" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 504.0 316.0 L 523.0 286.0 L 542.0 316.0 Z" fill="#fff7ed" stroke="#b45309" stroke-width="1.3"/>
+<path d="M 518.8 316.0 L 523.0 300.4 L 527.2 316.0 Z" fill="#b45309" stroke="none" stroke-width="0.8"/>
+<line x1="504.0" y1="316.0" x2="497.9" y2="318.0" stroke="#b45309" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="542.0" y1="316.0" x2="548.1" y2="318.0" stroke="#b45309" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 448.0 330.0 L 480.0 282.0 L 512.0 330.0 Z" fill="#fff7ed" stroke="#b45309" stroke-width="1.3"/>
+<path d="M 473.0 330.0 L 480.0 305.0 L 487.0 330.0 Z" fill="#b45309" stroke="none" stroke-width="0.8"/>
+<line x1="448.0" y1="330.0" x2="437.8" y2="332.0" stroke="#b45309" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="512.0" y1="330.0" x2="522.2" y2="332.0" stroke="#b45309" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="404.0" y1="342.0" x2="404.0" y2="268.0" stroke="#b45309" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 404.0 268.0 L 430.0 279.2 L 404.0 290.3 Z" fill="#b45309" stroke="#b45309" stroke-width="0.8"/>
+<text x="480.0" y="370.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#b45309" font-weight="700">Persia — 30,000</text>
+<rect x="672.0" y="125.0" width="27.0" height="11.0" rx="5.0" fill="#111827" stroke="#111827" stroke-width="0"/>
+<path d="M 695.0 125.0 L 702.0 112.0 L 709.0 114.0 L 698.0 130.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<path d="M 701.0 111.0 L 713.0 114.0 L 712.0 119.0 L 703.0 117.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<path d="M 702.0 111.0 L 703.0 105.0 L 706.0 110.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<line x1="675.0" y1="135.0" x2="673.0" y2="150.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="680.0" y1="135.0" x2="682.0" y2="150.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="693.0" y1="135.0" x2="691.0" y2="150.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="697.0" y1="135.0" x2="699.0" y2="150.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 672.0 129.0 Q 664.0 132.0 665.0 141.0" fill="none" stroke="#111827" stroke-width="2.0"/>
+<line x1="688.0" y1="124.0" x2="686.0" y2="132.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 684.0 124.0 L 685.0 114.0 L 692.0 114.0 L 693.0 124.0 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.5"/>
+<circle cx="688.5" cy="110.0" r="3.4" fill="#ffffff" stroke="#111827" stroke-width="1.1"/>
+<path d="M 685.0 109.0 A 3.6 3.6 0 0 1 692.0 109.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<line x1="691.0" y1="116.0" x2="698.0" y2="118.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="697.0" y="115.0" width="9.0" height="6.1" rx="1" fill="#ffffff" stroke="#8a1c5c" stroke-width="0.9"/>
+<line x1="697.8" y1="116.0" x2="701.5" y2="118.5" stroke="#8a1c5c" stroke-width="0.765" stroke-linecap="round"/>
+<line x1="705.2" y1="116.0" x2="701.5" y2="118.5" stroke="#8a1c5c" stroke-width="0.765" stroke-linecap="round"/>
+<rect x="622.0" y="445.0" width="27.0" height="11.0" rx="5.0" fill="#111827" stroke="#111827" stroke-width="0"/>
+<path d="M 645.0 445.0 L 652.0 432.0 L 659.0 434.0 L 648.0 450.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<path d="M 651.0 431.0 L 663.0 434.0 L 662.0 439.0 L 653.0 437.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<path d="M 652.0 431.0 L 653.0 425.0 L 656.0 430.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<line x1="625.0" y1="455.0" x2="623.0" y2="470.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="630.0" y1="455.0" x2="632.0" y2="470.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="643.0" y1="455.0" x2="641.0" y2="470.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="647.0" y1="455.0" x2="649.0" y2="470.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 622.0 449.0 Q 614.0 452.0 615.0 461.0" fill="none" stroke="#111827" stroke-width="2.0"/>
+<line x1="638.0" y1="444.0" x2="636.0" y2="452.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 634.0 444.0 L 635.0 434.0 L 642.0 434.0 L 643.0 444.0 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.5"/>
+<circle cx="638.5" cy="430.0" r="3.4" fill="#ffffff" stroke="#111827" stroke-width="1.1"/>
+<path d="M 635.0 429.0 A 3.6 3.6 0 0 1 642.0 429.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<line x1="641.0" y1="436.0" x2="648.0" y2="438.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="647.0" y="435.0" width="9.0" height="6.1" rx="1" fill="#ffffff" stroke="#8a1c5c" stroke-width="0.9"/>
+<line x1="647.8" y1="436.0" x2="651.5" y2="438.5" stroke="#8a1c5c" stroke-width="0.765" stroke-linecap="round"/>
+<line x1="655.2" y1="436.0" x2="651.5" y2="438.5" stroke="#8a1c5c" stroke-width="0.765" stroke-linecap="round"/>
+<g transform="translate(600.0,0) scale(-1,1)">
+<rect x="282.0" y="445.0" width="27.0" height="11.0" rx="5.0" fill="#111827" stroke="#111827" stroke-width="0"/>
+<path d="M 305.0 445.0 L 312.0 432.0 L 319.0 434.0 L 308.0 450.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<path d="M 311.0 431.0 L 323.0 434.0 L 322.0 439.0 L 313.0 437.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<path d="M 312.0 431.0 L 313.0 425.0 L 316.0 430.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<line x1="285.0" y1="455.0" x2="283.0" y2="470.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="290.0" y1="455.0" x2="292.0" y2="470.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="303.0" y1="455.0" x2="301.0" y2="470.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="307.0" y1="455.0" x2="309.0" y2="470.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 282.0 449.0 Q 274.0 452.0 275.0 461.0" fill="none" stroke="#111827" stroke-width="2.0"/>
+<line x1="298.0" y1="444.0" x2="296.0" y2="452.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 294.0 444.0 L 295.0 434.0 L 302.0 434.0 L 303.0 444.0 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.5"/>
+<circle cx="298.5" cy="430.0" r="3.4" fill="#ffffff" stroke="#111827" stroke-width="1.1"/>
+<path d="M 295.0 429.0 A 3.6 3.6 0 0 1 302.0 429.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<line x1="301.0" y1="436.0" x2="308.0" y2="438.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="307.0" y="435.0" width="9.0" height="6.1" rx="1" fill="#ffffff" stroke="#8a1c5c" stroke-width="0.9"/>
+<line x1="307.8" y1="436.0" x2="311.5" y2="438.5" stroke="#8a1c5c" stroke-width="0.765" stroke-linecap="round"/>
+<line x1="315.2" y1="436.0" x2="311.5" y2="438.5" stroke="#8a1c5c" stroke-width="0.765" stroke-linecap="round"/>
+</g>
+<line x1="288.0" y1="434.0" x2="316.0" y2="462.0" stroke="#b91c1c" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="288.0" y1="462.0" x2="316.0" y2="434.0" stroke="#b91c1c" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="284.0" y="465.0" width="11.0" height="7.5" rx="1" fill="#ffffff" stroke="#8a1c5c" stroke-width="0.8"/>
+<line x1="284.8" y1="466.0" x2="289.5" y2="469.3" stroke="#8a1c5c" stroke-width="0.68" stroke-linecap="round"/>
+<line x1="294.2" y1="466.0" x2="289.5" y2="469.3" stroke="#8a1c5c" stroke-width="0.68" stroke-linecap="round"/>
+<text x="480.0" y="46.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#6b7280" font-style="italic">dawn: one messenger did not arrive</text>
+<rect x="40.0" y="548.0" width="880.0" height="58.0" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2"/>
+<rect x="40.0" y="548.0" width="5.0" height="58.0" rx="2" fill="#0f766e" stroke="#0f766e" stroke-width="0"/>
+<text x="58.0" y="568.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">Two riders arrive and one does not. The general at the silent camp has no order, so he does not attack — and</text>
+<text x="58.0" y="589.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">the three who do attack get an even fight, not a win.</text>
+</svg>

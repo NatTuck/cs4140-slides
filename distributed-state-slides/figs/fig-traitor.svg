@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470">
+<defs><marker id="arw_111827" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker><marker id="arw_0f766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker><marker id="arw_b45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="arw_b91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="arw_1d4ed8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="arw_6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="arw_4b5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker><marker id="arw_15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="arw_6d28d9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker><marker id="arw_8a1c5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a1c5c"/></marker></defs>
+<rect width="960" height="470" fill="#ffffff"/>
+<text x="480.0" y="44.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#6b7280" font-style="italic">twenty thousand Persians, and one general who wants the coalition to lose</text>
+<path d="M 91.0 200.6 L 103.5 180.4 L 116.0 200.6 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 100.7 200.6 L 103.5 190.1 L 106.2 200.6 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="91.0" y1="200.6" x2="87.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="116.0" y1="200.6" x2="120.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 144.0 200.6 L 156.5 180.4 L 169.0 200.6 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 153.8 200.6 L 156.5 190.1 L 159.3 200.6 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="144.0" y1="200.6" x2="140.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="169.0" y1="200.6" x2="173.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 109.7 210.0 L 130.0 177.2 L 150.3 210.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 125.5 210.0 L 130.0 193.0 L 134.5 210.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="109.7" y1="210.0" x2="103.2" y2="212.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="150.3" y1="210.0" x2="156.8" y2="212.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="173.7" y1="222.0" x2="173.7" y2="167.9" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 173.7 167.9 L 191.4 175.5 L 173.7 183.0 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.8"/>
+<text x="173.7" y="159.9" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="8.58" fill="#8a1c5c" font-weight="700">1</text>
+<circle cx="130.0" cy="116.0" r="12.0" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/>
+<line x1="125.0" y1="111.0" x2="135.0" y2="121.0" stroke="#6b7280" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="125.0" y1="121.0" x2="135.0" y2="111.0" stroke="#6b7280" stroke-width="2.0" stroke-linecap="round"/>
+<text x="130.0" y="146.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="11" fill="#6b7280">stays home</text>
+<path d="M 321.0 200.6 L 333.5 180.4 L 346.0 200.6 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 330.7 200.6 L 333.5 190.1 L 336.2 200.6 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="321.0" y1="200.6" x2="317.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="346.0" y1="200.6" x2="350.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 374.0 200.6 L 386.5 180.4 L 399.0 200.6 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 383.8 200.6 L 386.5 190.1 L 389.3 200.6 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="374.0" y1="200.6" x2="370.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="399.0" y1="200.6" x2="403.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 339.7 210.0 L 360.0 177.2 L 380.3 210.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 355.5 210.0 L 360.0 193.0 L 364.5 210.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="339.7" y1="210.0" x2="333.2" y2="212.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="380.3" y1="210.0" x2="386.8" y2="212.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="403.7" y1="222.0" x2="403.7" y2="167.9" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 403.7 167.9 L 421.4 175.5 L 403.7 183.0 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.8"/>
+<text x="403.7" y="159.9" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="8.58" fill="#8a1c5c" font-weight="700">2</text>
+<circle cx="360.0" cy="116.0" r="12.0" fill="#15803d" stroke="#15803d" stroke-width="0"/>
+<path d="M 354.6 116.2 L 358.6 120.6 L 365.8 111.4" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+<text x="360.0" y="146.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="11" fill="#15803d" font-weight="700">attacks</text>
+<path d="M 551.0 200.6 L 563.5 180.4 L 576.0 200.6 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 560.7 200.6 L 563.5 190.1 L 566.2 200.6 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="551.0" y1="200.6" x2="547.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="576.0" y1="200.6" x2="580.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 604.0 200.6 L 616.5 180.4 L 629.0 200.6 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 613.8 200.6 L 616.5 190.1 L 619.3 200.6 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="604.0" y1="200.6" x2="600.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="629.0" y1="200.6" x2="633.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 569.7 210.0 L 590.0 177.2 L 610.3 210.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 585.5 210.0 L 590.0 193.0 L 594.5 210.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="569.7" y1="210.0" x2="563.2" y2="212.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="610.3" y1="210.0" x2="616.8" y2="212.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="633.7" y1="222.0" x2="633.7" y2="167.9" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 633.7 167.9 L 651.4 175.5 L 633.7 183.0 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.8"/>
+<text x="633.7" y="159.9" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="8.58" fill="#8a1c5c" font-weight="700">3</text>
+<circle cx="590.0" cy="116.0" r="12.0" fill="#15803d" stroke="#15803d" stroke-width="0"/>
+<path d="M 584.6 116.2 L 588.6 120.6 L 595.8 111.4" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+<text x="590.0" y="146.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="11" fill="#15803d" font-weight="700">attacks</text>
+<path d="M 781.0 200.6 L 793.5 180.4 L 806.0 200.6 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 790.7 200.6 L 793.5 190.1 L 796.2 200.6 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="781.0" y1="200.6" x2="777.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="806.0" y1="200.6" x2="810.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 834.0 200.6 L 846.5 180.4 L 859.0 200.6 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 843.8 200.6 L 846.5 190.1 L 849.3 200.6 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="834.0" y1="200.6" x2="830.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="859.0" y1="200.6" x2="863.0" y2="202.6" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<path d="M 799.7 210.0 L 820.0 177.2 L 840.3 210.0 Z" fill="#fbe9f2" stroke="#8a1c5c" stroke-width="1.3"/>
+<path d="M 815.5 210.0 L 820.0 193.0 L 824.5 210.0 Z" fill="#8a1c5c" stroke="none" stroke-width="0.8"/>
+<line x1="799.7" y1="210.0" x2="793.2" y2="212.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="840.3" y1="210.0" x2="846.8" y2="212.0" stroke="#8a1c5c" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="863.7" y1="222.0" x2="863.7" y2="167.9" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 863.7 167.9 L 881.4 175.5 L 863.7 183.0 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.8"/>
+<text x="863.7" y="159.9" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="8.58" fill="#8a1c5c" font-weight="700">4</text>
+<circle cx="820.0" cy="116.0" r="12.0" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/>
+<line x1="815.0" y1="111.0" x2="825.0" y2="121.0" stroke="#6b7280" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="815.0" y1="121.0" x2="825.0" y2="111.0" stroke="#6b7280" stroke-width="2.0" stroke-linecap="round"/>
+<text x="820.0" y="146.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="11" fill="#6b7280">stays home</text>
+<rect x="768.0" y="232.0" width="104.0" height="22.0" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="820.0" y="247.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="11" fill="#b91c1c" font-weight="700">bribed</text>
+<text x="130.0" y="247.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="11" fill="#6b7280">loyal</text>
+<line x1="762.0" y1="236.0" x2="390.8" y2="249.7" stroke="#b91c1c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M 384.0 250.0 L 391.7 246.4 L 391.9 253.0 Z" fill="#b91c1c" stroke="#b91c1c" stroke-width="0.6"/>
+<rect x="595.2" y="234.9" width="16.0" height="10.9" rx="1" fill="#ffffff" stroke="#b91c1c" stroke-width="1.0"/>
+<line x1="596.0" y1="235.9" x2="603.2" y2="241.2" stroke="#b91c1c" stroke-width="0.85" stroke-linecap="round"/>
+<line x1="610.4" y1="235.9" x2="603.2" y2="241.2" stroke="#b91c1c" stroke-width="0.85" stroke-linecap="round"/>
+<line x1="762.0" y1="254.0" x2="620.8" y2="250.2" stroke="#b91c1c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M 614.0 250.0 L 621.9 246.9 L 621.7 253.5 Z" fill="#b91c1c" stroke="#b91c1c" stroke-width="0.6"/>
+<rect x="691.8" y="245.3" width="16.0" height="10.9" rx="1" fill="#ffffff" stroke="#b91c1c" stroke-width="1.0"/>
+<line x1="692.6" y1="246.3" x2="699.8" y2="251.6" stroke="#b91c1c" stroke-width="0.85" stroke-linecap="round"/>
+<line x1="707.0" y1="246.3" x2="699.8" y2="251.6" stroke="#b91c1c" stroke-width="0.85" stroke-linecap="round"/>
+<text x="480.0" y="330.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="11" fill="#b91c1c">two stories, one of them false</text>
+<rect x="60.0" y="356.0" width="840.0" height="44.0" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="80.0" y="383.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">20,000 Byzantines attack</text>
+<text x="480.0" y="383.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#b45309" font-weight="700">against 20,000 Persians</text>
+<text x="880.0" y="383.0" text-anchor="end" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#b45309" font-weight="700">an even fight</text>
+<rect x="30.0" y="410.0" width="900.0" height="58.0" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2"/>
+<rect x="30.0" y="410.0" width="5.0" height="58.0" rx="2" fill="#0f766e" stroke="#0f766e" stroke-width="0"/>
+<text x="48.0" y="430.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">The traitor does not need to win. He needs exactly two loyal generals to attack, which is even, and he gets them</text>
+<text x="48.0" y="451.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">by telling each one a different story about the other two.</text>
+</svg>

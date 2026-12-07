@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580">
+<defs><marker id="arw_111827" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker><marker id="arw_0f766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker><marker id="arw_b45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="arw_b91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="arw_1d4ed8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="arw_6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="arw_4b5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker><marker id="arw_15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="arw_6d28d9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker><marker id="arw_8a1c5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a1c5c"/></marker></defs>
+<rect width="960" height="580" fill="#ffffff"/>
+<line x1="220.0" y1="110.0" x2="220.0" y2="420.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="740.0" y1="110.0" x2="740.0" y2="420.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 209.2 96.0 A 10.8 10.8 0 0 1 230.8 96.0 L 209.2 96.0 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="1.0"/>
+<path d="M 209.2 96.0 L 212.2 96.0 L 212.2 105.6 L 209.2 104.4 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.5"/>
+<path d="M 227.2 96.0 L 230.8 96.0 L 230.8 106.8 L 227.2 104.4 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.5"/>
+<line x1="230.8" y1="96.0" x2="231.4" y2="104.4" stroke="#8a1c5c" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 217.6 85.8 Q 218.8 76.8 227.2 73.2" fill="none" stroke="#b45309" stroke-width="3.12"/>
+<path d="M 217.6 85.8 Q 220.7 76.8 228.6 73.2" fill="none" stroke="#b45309" stroke-width="3.12"/>
+<path d="M 217.6 85.8 Q 222.6 76.8 230.1 73.2" fill="none" stroke="#b45309" stroke-width="3.12"/>
+<line x1="215.2" y1="105.6" x2="215.2" y2="110.4" stroke="#8a1c5c" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 729.2 96.0 A 10.8 10.8 0 0 1 750.8 96.0 L 729.2 96.0 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="1.0"/>
+<path d="M 729.2 96.0 L 732.2 96.0 L 732.2 105.6 L 729.2 104.4 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.5"/>
+<path d="M 747.2 96.0 L 750.8 96.0 L 750.8 106.8 L 747.2 104.4 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.5"/>
+<line x1="750.8" y1="96.0" x2="751.4" y2="104.4" stroke="#8a1c5c" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 737.6 85.8 Q 738.8 76.8 747.2 73.2" fill="none" stroke="#b45309" stroke-width="3.12"/>
+<path d="M 737.6 85.8 Q 740.7 76.8 748.6 73.2" fill="none" stroke="#b45309" stroke-width="3.12"/>
+<path d="M 737.6 85.8 Q 742.6 76.8 750.1 73.2" fill="none" stroke="#b45309" stroke-width="3.12"/>
+<line x1="735.2" y1="105.6" x2="735.2" y2="110.4" stroke="#8a1c5c" stroke-width="1.2" stroke-linecap="round"/>
+<text x="220.0" y="74.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">general 1</text>
+<text x="740.0" y="74.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">general 2</text>
+<line x1="220.0" y1="110.0" x2="220.0" y2="420.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="740.0" y1="110.0" x2="740.0" y2="420.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="220.0" y1="170.0" x2="733.2" y2="170.0" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 740.0 170.0 L 732.2 173.3 L 732.2 166.7 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.6"/>
+<text x="480.0" y="163.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c">command: attack at dawn</text>
+<line x1="740.0" y1="240.0" x2="226.8" y2="240.0" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 220.0 240.0 L 227.8 236.7 L 227.8 243.3 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.6"/>
+<text x="480.0" y="233.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c">confirm: I have it</text>
+<line x1="220.0" y1="310.0" x2="733.2" y2="310.0" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 740.0 310.0 L 732.2 313.3 L 732.2 306.7 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.6"/>
+<text x="480.0" y="303.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c">ackconf: I know you have it</text>
+<line x1="260.0" y1="350.0" x2="693.2" y2="350.0" stroke="#b45309" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M 700.0 350.0 L 692.2 353.3 L 692.2 346.7 Z" fill="#b45309" stroke="#b45309" stroke-width="0.6"/>
+<text x="480.0" y="366.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="11" fill="#b45309">no ackconf in time: resend the command</text>
+<rect x="452.0" y="445.0" width="27.0" height="11.0" rx="5.0" fill="#111827" stroke="#111827" stroke-width="0"/>
+<path d="M 475.0 445.0 L 482.0 432.0 L 489.0 434.0 L 478.0 450.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<path d="M 481.0 431.0 L 493.0 434.0 L 492.0 439.0 L 483.0 437.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<path d="M 482.0 431.0 L 483.0 425.0 L 486.0 430.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<line x1="455.0" y1="455.0" x2="453.0" y2="470.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="460.0" y1="455.0" x2="462.0" y2="470.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="473.0" y1="455.0" x2="471.0" y2="470.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="477.0" y1="455.0" x2="479.0" y2="470.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 452.0 449.0 Q 444.0 452.0 445.0 461.0" fill="none" stroke="#111827" stroke-width="2.0"/>
+<line x1="468.0" y1="444.0" x2="466.0" y2="452.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 464.0 444.0 L 465.0 434.0 L 472.0 434.0 L 473.0 444.0 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.5"/>
+<circle cx="468.5" cy="430.0" r="3.4" fill="#ffffff" stroke="#111827" stroke-width="1.1"/>
+<path d="M 465.0 429.0 A 3.6 3.6 0 0 1 472.0 429.0 Z" fill="#111827" stroke="#111827" stroke-width="0.5"/>
+<line x1="471.0" y1="436.0" x2="478.0" y2="438.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="477.0" y="435.0" width="9.0" height="6.1" rx="1" fill="#ffffff" stroke="#8a1c5c" stroke-width="0.9"/>
+<line x1="477.8" y1="436.0" x2="481.5" y2="438.5" stroke="#8a1c5c" stroke-width="0.765" stroke-linecap="round"/>
+<line x1="485.2" y1="436.0" x2="481.5" y2="438.5" stroke="#8a1c5c" stroke-width="0.765" stroke-linecap="round"/>
+<text x="470.0" y="500.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="11" fill="#6b7280">each message is a rider, and a rider can be killed</text>
+<rect x="30.0" y="512.0" width="900.0" height="58.0" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2"/>
+<rect x="30.0" y="512.0" width="5.0" height="58.0" rx="2" fill="#0f766e" stroke="#0f766e" stroke-width="0"/>
+<text x="48.0" y="532.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">Three messages and one and a half round trips: command, confirm, acknowledge, with a clock that resends when</text>
+<text x="48.0" y="553.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">the expected message does not arrive. Two generals can converge this way.</text>
+</svg>

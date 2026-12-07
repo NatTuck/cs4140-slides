@@ -1,0 +1,350 @@
+---
+pagetitle: "Four Generals"
+author: "CS 4140 — Software Engineering"
+date: today
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    css: assets/fonts.css
+    html-math-method: plain
+    slide-number: true
+    incremental: false
+    progress: true
+    hash: true
+    center: false
+    code-line-numbers: true
+    footer: "CS 4140 — Distributed State"
+    margin: 0.09
+---
+
+# Four Generals
+
+Distributed state, from a siege to a browser.
+
+![](figs/fig-siege.svg)
+
+# Part I — The Siege
+
+## Three of four is an even fight, and even is not winning {.smaller}
+
+<div class="beat">The problem</div>
+
+![](figs/fig-threshold.svg)
+
+> The order is one message. The number of generals who must receive it is a
+> fact about the enemy, and the enemy is not in the conversation.
+
+## A general's knowledge is the messages that reached him {.smaller}
+
+<div class="beat">The mechanism</div>
+
+::: {.steps style="height:480px"}
+
+![](figs/fig-dawn-01.svg)
+
+![](figs/fig-dawn-02.svg){.fragment}
+
+![](figs/fig-dawn-03.svg){.fragment}
+
+:::
+
+## Dawn arrives whether or not the messenger did {.smaller}
+
+<div class="beat">The problem</div>
+
+![](figs/fig-knows.svg)
+
+> General 3 is not refusing to attack. He has no idea there was a plan.
+
+## A confirmation tells you what he got, not what he will do {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-confirm.svg)
+
+> Each message moves the doubt to the other general. None of them removes it.
+
+## Three messages make two generals agree, if a clock is enough {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-handshake.svg)
+
+> This is the three-way handshake, and it is what a TCP connection is: a
+> message, a reply, and a reply to the reply.
+
+## But an acknowledgement needs an acknowledgement {.smaller}
+
+<div class="beat">The cost</div>
+
+![](figs/fig-regress.svg)
+
+> Two generals can reach a state they both believe is settled. They cannot
+> reach a state that is settled.
+
+## A proposal is not a fact about the other three {.smaller}
+
+<div class="beat">The turn</div>
+
+| what the message says | what general 2 must know to act on it |
+|---|---|
+| attack at dawn | that the plan is real — not that anyone else will come |
+| attack if 3/4 agree | what the other two said, and whether they meant it |
+| attack if 3/4 agree, and here is who said what | whether the list is true |
+
+A conditional order does not remove the problem. It moves it into the
+condition, where it is harder to see.
+
+## One bribed general is enough to break the coalition {.smaller}
+
+<div class="beat">The problem</div>
+
+![](figs/fig-traitor.svg)
+
+> The traitor does not need to win. He needs exactly two loyal generals to
+> attack, and he gets them by telling each one a different story.
+
+## Two worlds can hand one general the same inbox {.smaller}
+
+<div class="beat">The evidence</div>
+
+![](figs/fig-twoworlds.svg)
+
+> If no protocol can tell the two worlds apart, no protocol can be right in
+> both of them.
+
+## With oral messages, four generals tolerate exactly one liar {.smaller}
+
+<div class="beat">The evidence</div>
+
+![](figs/fig-bft.svg)
+
+> Agreement survives `f` liars only when `n ≥ 3f + 1`. The story's four is not
+> an arbitrary number: it is the smallest one that leaves a loyal majority.
+
+# Part II — The Browser Is a General
+
+## Every web application has one node you do not control {.smaller}
+
+<div class="beat">The claim</div>
+
+![](figs/fig-untrusted.svg)
+
+> A request is a message, and the browser composes it. Every rule about browser
+> state is a rule about which copy may be believed.
+
+## Two of the three values are push-only {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-slot.svg)
+
+> The browser may draw the balance. It may not decide it.
+
+## A single source of truth is a decision, not a feature {.smaller}
+
+<div class="beat">The decision</div>
+
+| the state | an example | where it lives |
+|---|---|---|
+| significant | token balance, jackpot | the server, pushed to the browser |
+| the session | who you are | a signed cookie the server checks |
+| derived | wheel position, the current screen | the browser, and nowhere else |
+
+**Significant** means: if the browser could change it, the game would be
+wrong. That is the test, and it is a test about consequences, not about size.
+
+## If the server is down, the app is down, and that is the price {.smaller}
+
+<div class="beat">The cost</div>
+
+The slot machine has no offline mode, and that is not an oversight. If the
+balance is only true on the server, then no server means no spin.
+
+The honest options are:
+
+- **a second server** — the redundancy lecture, not a local balance
+- **a queue of spins** — an offline write that the server may later refuse
+- **a local balance** — a second source of truth, and now the browser can lie
+
+> You cannot have a single source of truth and an offline write. Pick one.
+
+## The browser knows seven of fifty-two cards {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-poker.svg)
+
+> The browser is a rendering cache for a game it cannot play alone.
+
+## Three rules, and the bug each one prevents {.smaller}
+
+<div class="beat">The evidence</div>
+
+| the rule | the bug it prevents |
+|---|---|
+| make state explicit | state hiding in the DOM, or in a closure |
+| one source of local truth per fact | two copies that drift apart |
+| centralize when you can | a hundred places that each know a little |
+
+None of these is a distributed-systems rule. All three are how you keep the
+browser's copy honest enough to render — which is the only job it has.
+
+# Part III — When There Is No Server
+
+## Offline edits are a merge problem, and merge has no general solution {.smaller}
+
+<div class="beat">The problem</div>
+
+Two people edit the same thing with no network. Both edits are valid, both are
+wanted, and the moment they meet, something has to decide.
+
+- **if the data can be merged** — do the merge, and nobody notices
+- **if it cannot** — keep both versions and ask a human
+- **if you do neither** — one edit is silently lost
+
+> The question is never "how do we sync?" It is "what shape is the data, and
+> what does that shape let us do?"
+
+## Two counters merge because addition does not care about order {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-counter.svg)
+
+> The merge is safe because the data has the right shape, not because the code
+> is careful.
+
+## What the data is decides what the merge can do {.smaller}
+
+<div class="beat">The evidence</div>
+
+![](figs/fig-merge.svg)
+
+> Every merge rule is a choice about what to lose.
+
+## A shared document has no such property {.smaller}
+
+<div class="beat">The cost</div>
+
+![](figs/fig-doc.svg)
+
+> Git asks a human. So does every editor that claims to have solved this.
+
+## Last-write-wins is a rule that loses an edit quietly {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-book.svg)
+
+> A log keeps both edits and moves the decision to later, with the history in
+> front of whoever makes it.
+
+## Change the data, not the merge {.smaller}
+
+<div class="beat">The decision</div>
+
+| if the data is | store | and the merge is |
+|---|---|---|
+| a count | the sum, or a log of deltas | addition |
+| a set | add-only entries | union |
+| a record | a log of edits, with timestamps | replay, then ask |
+| a document | versions, or operations | a human, or a CRDT |
+
+The left column is the decision. The right column is what you get for free once
+you have made it.
+
+# Part IV — Raft, and the Generals Who Do Not Lie
+
+## Raft is what you run when the generals are loyal and the messengers die {.smaller}
+
+<div class="beat">The claim</div>
+
+Raft is consensus for the other case: every node is honest, and the messages
+still vanish, arrive late, and arrive twice.
+
+| it assumes | it decides | it costs |
+|---|---|---|
+| a crash, not a lie | the order of a log | a majority per write |
+| messages that may vanish | who leads in this term | a leader you must replace |
+
+The log is the state. Agree on the order of the entries and every node that
+replays them arrives at the same answer.
+
+## Three roles, one term at a time {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-raft-roles.svg)
+
+> A term has at most one leader, and a higher term is how a node learns it has
+> been superseded.
+
+## A timeout starts an election {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-raft-election.svg)
+
+## A write commits when a majority has it {.smaller}
+
+<div class="beat">The mechanism</div>
+
+![](figs/fig-raft-log.svg)
+
+> The leader is the only writer, and a majority is the only acknowledgement
+> that counts.
+
+## Two majorities always overlap, so a stale candidate cannot win {.smaller}
+
+<div class="beat">The evidence</div>
+
+![](figs/fig-raft-quorum.svg)
+
+> The election restriction is the safety argument: a candidate needs a log at
+> least as up to date as any voter's.
+
+## What Raft does not do {.smaller}
+
+<div class="beat">The cost</div>
+
+| what it does not do | why |
+|---|---|
+| tolerate a liar | one Byzantine node breaks the safety argument; that is Part I |
+| avoid the round trip | every write waits for a majority to store it |
+| span two regions | it is one cluster in one place; the other lecture is about copies |
+| make a retry safe | a client that times out must retry, and must be idempotent |
+
+Raft gives you one ordered log per cluster, and nothing more. Everything the
+last three parts argued about is still true inside it.
+
+# Wrap
+
+## Five things to remember {.smaller}
+
+<div class="beat">The claim</div>
+
+1. **A node's knowledge is the messages that reached it.** Everything a general
+   does, he does on that basis, and no protocol can widen it.
+2. **With liars, agreement needs a bound; with none, a majority is enough.**
+   The handshake is not agreement, and Raft is what agreement actually costs.
+3. **The browser is the untrusted node**, so the server holds the truth and the
+   browser holds a copy. That is a design decision, not a limitation.
+4. **A merge is safe when the data is shaped for it.** Addition merges; a
+   paragraph does not.
+5. **Change the data, not the merge.** The algorithm is the last place to look.
+
+## Where this goes {.smaller}
+
+<div class="beat">The turn</div>
+
+- **Down:** Part IV is the crash-fault case of consensus. Paxos is the same
+  idea reached from the other direction, and the commit point from the NoSQL
+  lecture is what the log is for.
+- **Sideways:** the redundancy lecture asked how many copies of the answer you
+  keep. This one asked who is allowed to have an answer at all.
+- **Up:** CRDTs and collaborative editors are the project of making more data
+  look like the counter, and less like the paragraph.
+- **For the project:** one source of truth per fact, and every other copy
+  labelled a copy. It is the cheapest distributed-systems decision you will
+  make.

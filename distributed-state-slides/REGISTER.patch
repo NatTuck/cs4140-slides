@@ -1,0 +1,41 @@
+diff --git a/_quarto.yml b/_quarto.yml
+index 1703348..13d7454 100644
+--- a/_quarto.yml
++++ b/_quarto.yml
+@@ -4,6 +4,7 @@ project:
+   render:
+     - "index.qmd"
+     - "nosql-slides/index.qmd"
++    - "distributed-state-slides/index.qmd"
+     - "redundancy-slides/index.qmd"
+   resources:
+     - "**/assets/**"
+@@ -18,6 +19,8 @@ website:
+         menu:
+           - text: One Commit Point (NoSQL)
+             href: nosql-slides/index.qmd
++          - text: Four Generals (distributed state)
++            href: distributed-state-slides/index.qmd
+           - text: The Second Copy (redundancy)
+             href: redundancy-slides/index.qmd
+   search: true
+diff --git a/index.qmd b/index.qmd
+index ff33bb7..fc93de0 100644
+--- a/index.qmd
++++ b/index.qmd
+@@ -11,6 +11,15 @@ Lecture slides for CS 4140 — Software Engineering.
+   not survive multiple writers across machines, and every system in the lecture
+   is a position on where that point goes and who pays for it.
+ 
++## Distributed state
++
++- [Four Generals](distributed-state-slides/index.qmd) — one lecture on
++  distributed state, from a siege to a browser. Four generals cannot agree
++  because each one only knows what a messenger told him; the browser is one of
++  those generals, so the server holds the truth and the browser holds a copy;
++  and offline edits are a merge problem whose answer depends on the shape of
++  the data.
++
+ ## Reliability
+ 
+ - [The Second Copy](redundancy-slides/index.qmd) — one lecture on redundancy,

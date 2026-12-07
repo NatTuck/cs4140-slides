@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500">
+<defs><marker id="arw_111827" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker><marker id="arw_0f766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker><marker id="arw_b45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="arw_b91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="arw_1d4ed8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="arw_6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="arw_4b5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker><marker id="arw_15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="arw_6d28d9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker><marker id="arw_8a1c5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a1c5c"/></marker></defs>
+<rect width="960" height="500" fill="#ffffff"/>
+<rect x="30.0" y="40.0" width="290.0" height="340.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="175.0" y="70.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">one message</text>
+<line x1="90.0" y1="100.0" x2="90.0" y2="300.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="260.0" y1="100.0" x2="260.0" y2="300.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="90.0" y1="150.0" x2="253.2" y2="150.0" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 260.0 150.0 L 252.2 153.3 L 252.2 146.7 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.6"/>
+<text x="175.0" y="143.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#8a1c5c">command</text>
+<text x="90.0" y="96.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">1</text>
+<text x="260.0" y="96.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">2</text>
+<text x="90.0" y="322.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#111827">I sent it</text>
+<text x="260.0" y="322.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#111827">I have it</text>
+<rect x="340.0" y="40.0" width="290.0" height="340.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="485.0" y="70.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">and a confirmation</text>
+<line x1="400.0" y1="100.0" x2="400.0" y2="300.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="570.0" y1="100.0" x2="570.0" y2="300.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="400.0" y1="150.0" x2="563.2" y2="150.0" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 570.0 150.0 L 562.2 153.3 L 562.2 146.7 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.6"/>
+<text x="485.0" y="143.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#8a1c5c">command</text>
+<line x1="570.0" y1="225.0" x2="406.8" y2="225.0" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 400.0 225.0 L 407.8 221.7 L 407.8 228.3 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.6"/>
+<text x="485.0" y="218.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#8a1c5c">confirm</text>
+<text x="400.0" y="96.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">1</text>
+<text x="570.0" y="96.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">2</text>
+<text x="400.0" y="322.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#111827">2 has it</text>
+<text x="570.0" y="322.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#111827">does he know I got it?</text>
+<rect x="650.0" y="40.0" width="290.0" height="340.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="795.0" y="70.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">and an acknowledgement</text>
+<line x1="710.0" y1="100.0" x2="710.0" y2="300.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="880.0" y1="100.0" x2="880.0" y2="300.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="710.0" y1="150.0" x2="873.2" y2="150.0" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 880.0 150.0 L 872.2 153.3 L 872.2 146.7 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.6"/>
+<text x="795.0" y="143.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#8a1c5c">command</text>
+<line x1="880.0" y1="225.0" x2="716.8" y2="225.0" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 710.0 225.0 L 717.8 221.7 L 717.8 228.3 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.6"/>
+<text x="795.0" y="218.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#8a1c5c">confirm</text>
+<line x1="710.0" y1="300.0" x2="873.2" y2="300.0" stroke="#8a1c5c" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 880.0 300.0 L 872.2 303.3 L 872.2 296.7 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.6"/>
+<text x="795.0" y="293.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#8a1c5c">ackconf</text>
+<text x="710.0" y="96.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">1</text>
+<text x="880.0" y="96.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">2</text>
+<text x="710.0" y="322.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#111827">does he know I know?</text>
+<text x="880.0" y="322.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#111827">1 knows I have it</text>
+<rect x="30.0" y="412.0" width="900.0" height="79.0" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2"/>
+<rect x="30.0" y="412.0" width="5.0" height="79.0" rx="2" fill="#0f766e" stroke="#0f766e" stroke-width="0"/>
+<text x="48.0" y="432.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">One message tells general 2 the plan. A confirmation tells general 1 that general 2 has it — and leaves general 2</text>
+<text x="48.0" y="453.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">unsure whether his confirmation arrived. Each message moves the doubt to the other general; none of them</text>
+<text x="48.0" y="474.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">removes it.</text>
+</svg>

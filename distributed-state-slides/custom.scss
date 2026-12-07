@@ -1,0 +1,157 @@
+/*-- scss:defaults --*/
+
+// CS 4140 deck theme. Tyrian purple, so this lecture is distinguishable at a
+// glance from the teal "One Commit Point" deck and the indigo "The Second
+// Copy" one, the same way the CS 2010 decks differ from each other by colour.
+//
+// The three decks share every other house rule: the bundled fonts, the
+// four-beat label, the .claim box, the .smaller headline. Only the hue
+// changes.
+$presentation-heading-color: #8a1c5c;
+$presentation-heading-font-weight: 700;
+$link-color: #8a1c5c;
+$code-block-font-size: 0.78em;
+
+/*-- scss:rules --*/
+
+// The fonts are in assets/fonts.css, linked with `css:` in the deck's YAML,
+// for the reason given at the top of that file.
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  text-transform: none;
+}
+
+.reveal .slide-number {
+  color: #8a1c5c;
+}
+
+.reveal .footer {
+  font-size: 0.5em;
+  color: #6b7280;
+}
+
+.reveal table {
+  font-size: 0.78em;
+}
+
+.reveal table th {
+  background: #fdf2f8;
+}
+
+.reveal table tr:nth-child(even) td {
+  background: #faf7f9;
+}
+
+.reveal table code {
+  background: none;
+  color: #8a1c5c;
+}
+
+.reveal p code,
+.reveal li code,
+.reveal td code {
+  color: #8a1c5c;
+  background: #fdf2f8;
+  padding: 0.04em 0.22em;
+  border-radius: 3px;
+}
+
+// A part title is a title and a line of orientation, nothing else.
+.reveal h1 {
+  font-size: 2.1em;
+}
+
+.reveal .columns {
+  align-items: center;
+}
+
+.reveal .column p {
+  margin-bottom: 0.25em;
+}
+
+// The four beats, labelled at the top of a slide. Same size and tracking as
+// the other two decks, so the three read as one course.
+.reveal .beat {
+  font-size: 0.5em;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #9d3a72;
+  font-weight: 700;
+  margin: 0 0 0.45em 0;
+}
+
+// A blockquote is how a definition or a quoted claim appears on a slide.
+.reveal blockquote {
+  border-left: 5px solid #e3aecb;
+  background: #fdf2f8;
+  padding: 0.45em 0.8em;
+  margin: 0.8em 0 0.4em 0;
+  font-style: normal;
+  font-size: 0.86em;
+  color: #1f2937;
+  box-shadow: none;
+  width: auto;
+}
+
+// The one sentence a slide exists to say.
+.reveal .claim {
+  text-align: center;
+  font-size: 1.2em;
+  margin: 0.7em 0;
+  color: #8a1c5c;
+  font-weight: 700;
+}
+
+// A caption under a figure, for the line that reads the picture.
+.reveal .cap {
+  text-align: center;
+  font-size: 0.62em;
+  color: #4b5563;
+  margin-top: 0.15em;
+}
+
+// The ledger: what a level buys and what it costs, two columns with no table
+// chrome, so it reads as a balance rather than a grid.
+.reveal .ledger {
+  display: flex;
+  gap: 1.2em;
+  font-size: 0.8em;
+  margin: 0.4em 0;
+}
+
+.reveal .ledger > div {
+  flex: 1;
+  border-top: 3px solid #8a1c5c;
+  padding-top: 0.35em;
+}
+
+.reveal .ledger .cost {
+  border-top-color: #b45309;
+}
+
+// Stepped figures: every frame is absolutely positioned at the same size, so
+// the container's height comes from the inline style and the picture does not
+// jump between fragments. The siege is drawn in three frames, and they have to
+// overlay exactly or the camps jump when the slide advances.
+.reveal .steps {
+  position: relative;
+  width: 100%;
+  margin: 0.1em auto 0 auto;
+}
+
+.reveal .steps p {
+  margin: 0;
+  line-height: 0;
+}
+
+.reveal .steps img {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 100%;
+  width: auto;
+  max-width: none;
+}

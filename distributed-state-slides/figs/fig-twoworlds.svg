@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="490" viewBox="0 0 960 490">
+<defs><marker id="arw_111827" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker><marker id="arw_0f766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker><marker id="arw_b45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="arw_b91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="arw_1d4ed8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="arw_6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="arw_4b5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker><marker id="arw_15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="arw_6d28d9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker><marker id="arw_8a1c5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a1c5c"/></marker></defs>
+<rect width="960" height="490" fill="#ffffff"/>
+<rect x="30.0" y="40.0" width="430.0" height="372.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="245.0" y="70.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#8a1c5c" font-weight="700">world A</text>
+<path d="M 231.5 120.0 A 13.5 13.5 0 0 1 258.5 120.0 L 231.5 120.0 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="1.0"/>
+<path d="M 231.5 120.0 L 235.2 120.0 L 235.2 132.0 L 231.5 130.5 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.5"/>
+<path d="M 254.0 120.0 L 258.5 120.0 L 258.5 133.5 L 254.0 130.5 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.5"/>
+<line x1="258.5" y1="120.0" x2="259.2" y2="130.5" stroke="#8a1c5c" stroke-width="3.0" stroke-linecap="round"/>
+<path d="M 242.0 107.2 Q 243.5 96.0 254.0 91.5" fill="none" stroke="#b45309" stroke-width="3.9000000000000004"/>
+<path d="M 242.0 107.2 Q 245.9 96.0 255.8 91.5" fill="none" stroke="#b45309" stroke-width="3.9000000000000004"/>
+<path d="M 242.0 107.2 Q 248.3 96.0 257.6 91.5" fill="none" stroke="#b45309" stroke-width="3.9000000000000004"/>
+<line x1="239.0" y1="132.0" x2="239.0" y2="138.0" stroke="#8a1c5c" stroke-width="1.2" stroke-linecap="round"/>
+<text x="245.0" y="160.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="11" fill="#4b5563">general 2</text>
+<rect x="160.0" y="180.0" width="26.0" height="17.7" rx="1" fill="#ffffff" stroke="#8a1c5c" stroke-width="1.2"/>
+<line x1="160.8" y1="181.0" x2="173.0" y2="190.3" stroke="#8a1c5c" stroke-width="1.02" stroke-linecap="round"/>
+<line x1="185.2" y1="181.0" x2="173.0" y2="190.3" stroke="#8a1c5c" stroke-width="1.02" stroke-linecap="round"/>
+<rect x="218.0" y="180.0" width="26.0" height="17.7" rx="1" fill="#ffffff" stroke="#8a1c5c" stroke-width="1.2"/>
+<line x1="218.8" y1="181.0" x2="231.0" y2="190.3" stroke="#8a1c5c" stroke-width="1.02" stroke-linecap="round"/>
+<line x1="243.2" y1="181.0" x2="231.0" y2="190.3" stroke="#8a1c5c" stroke-width="1.02" stroke-linecap="round"/>
+<rect x="276.0" y="180.0" width="26.0" height="17.7" rx="1" fill="#ffffff" stroke="#8a1c5c" stroke-width="1.2"/>
+<line x1="276.8" y1="181.0" x2="289.0" y2="190.3" stroke="#8a1c5c" stroke-width="1.02" stroke-linecap="round"/>
+<line x1="301.2" y1="181.0" x2="289.0" y2="190.3" stroke="#8a1c5c" stroke-width="1.02" stroke-linecap="round"/>
+<text x="245.0" y="222.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#6b7280">the same three messages</text>
+<line x1="50.0" y1="244.0" x2="440.0" y2="244.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="245.0" y="274.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#111827">general 1 is loyal</text>
+<text x="245.0" y="300.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#111827">3 generals attack</text>
+<text x="245.0" y="326.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#111827" font-weight="700">attacking is correct</text>
+<text x="245.0" y="356.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#6b7280" font-style="italic">but the world is different</text>
+<rect x="500.0" y="40.0" width="430.0" height="372.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="715.0" y="70.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#8a1c5c" font-weight="700">world B</text>
+<path d="M 701.5 120.0 A 13.5 13.5 0 0 1 728.5 120.0 L 701.5 120.0 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="1.0"/>
+<path d="M 701.5 120.0 L 705.2 120.0 L 705.2 132.0 L 701.5 130.5 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.5"/>
+<path d="M 724.0 120.0 L 728.5 120.0 L 728.5 133.5 L 724.0 130.5 Z" fill="#8a1c5c" stroke="#8a1c5c" stroke-width="0.5"/>
+<line x1="728.5" y1="120.0" x2="729.2" y2="130.5" stroke="#8a1c5c" stroke-width="3.0" stroke-linecap="round"/>
+<path d="M 712.0 107.2 Q 713.5 96.0 724.0 91.5" fill="none" stroke="#b45309" stroke-width="3.9000000000000004"/>
+<path d="M 712.0 107.2 Q 715.9 96.0 725.8 91.5" fill="none" stroke="#b45309" stroke-width="3.9000000000000004"/>
+<path d="M 712.0 107.2 Q 718.3 96.0 727.6 91.5" fill="none" stroke="#b45309" stroke-width="3.9000000000000004"/>
+<line x1="709.0" y1="132.0" x2="709.0" y2="138.0" stroke="#8a1c5c" stroke-width="1.2" stroke-linecap="round"/>
+<text x="715.0" y="160.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="11" fill="#4b5563">general 2</text>
+<rect x="630.0" y="180.0" width="26.0" height="17.7" rx="1" fill="#ffffff" stroke="#8a1c5c" stroke-width="1.2"/>
+<line x1="630.8" y1="181.0" x2="643.0" y2="190.3" stroke="#8a1c5c" stroke-width="1.02" stroke-linecap="round"/>
+<line x1="655.2" y1="181.0" x2="643.0" y2="190.3" stroke="#8a1c5c" stroke-width="1.02" stroke-linecap="round"/>
+<rect x="688.0" y="180.0" width="26.0" height="17.7" rx="1" fill="#ffffff" stroke="#8a1c5c" stroke-width="1.2"/>
+<line x1="688.8" y1="181.0" x2="701.0" y2="190.3" stroke="#8a1c5c" stroke-width="1.02" stroke-linecap="round"/>
+<line x1="713.2" y1="181.0" x2="701.0" y2="190.3" stroke="#8a1c5c" stroke-width="1.02" stroke-linecap="round"/>
+<rect x="746.0" y="180.0" width="26.0" height="17.7" rx="1" fill="#ffffff" stroke="#8a1c5c" stroke-width="1.2"/>
+<line x1="746.8" y1="181.0" x2="759.0" y2="190.3" stroke="#8a1c5c" stroke-width="1.02" stroke-linecap="round"/>
+<line x1="771.2" y1="181.0" x2="759.0" y2="190.3" stroke="#8a1c5c" stroke-width="1.02" stroke-linecap="round"/>
+<text x="715.0" y="222.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#6b7280">the same three messages</text>
+<line x1="520.0" y1="244.0" x2="910.0" y2="244.0" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+<text x="715.0" y="274.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#111827">general 1 is a traitor</text>
+<text x="715.0" y="300.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#111827">2 generals attack</text>
+<text x="715.0" y="326.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#b91c1c" font-weight="700">attacking is wrong</text>
+<text x="715.0" y="356.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#6b7280" font-style="italic">but the world is different</text>
+<rect x="30.0" y="424.0" width="900.0" height="58.0" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2"/>
+<rect x="30.0" y="424.0" width="5.0" height="58.0" rx="2" fill="#0f766e" stroke="#0f766e" stroke-width="0"/>
+<text x="48.0" y="444.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">General 2 cannot tell the two worlds apart: every message in his hand is identical. A protocol that tells him to</text>
+<text x="48.0" y="465.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">attack is right in A and wrong in B, so no protocol is right in both.</text>
+</svg>

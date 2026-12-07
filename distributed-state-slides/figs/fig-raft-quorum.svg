@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390">
+<defs><marker id="arw_111827" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker><marker id="arw_0f766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker><marker id="arw_b45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="arw_b91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="arw_1d4ed8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="arw_6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="arw_4b5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker><marker id="arw_15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="arw_6d28d9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker><marker id="arw_8a1c5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a1c5c"/></marker></defs>
+<rect width="960" height="390" fill="#ffffff"/>
+<circle cx="180.0" cy="170.0" r="32.0" fill="#ffffff" stroke="#8a1c5c" stroke-width="1.8"/>
+<text x="180.0" y="175.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">N1</text>
+<circle cx="330.0" cy="170.0" r="32.0" fill="#ffffff" stroke="#8a1c5c" stroke-width="1.8"/>
+<text x="330.0" y="175.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">N2</text>
+<circle cx="480.0" cy="170.0" r="32.0" fill="#ffffff" stroke="#8a1c5c" stroke-width="1.8"/>
+<text x="480.0" y="175.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">N3</text>
+<circle cx="630.0" cy="170.0" r="32.0" fill="#ffffff" stroke="#8a1c5c" stroke-width="1.8"/>
+<text x="630.0" y="175.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">N4</text>
+<circle cx="780.0" cy="170.0" r="32.0" fill="#ffffff" stroke="#8a1c5c" stroke-width="1.8"/>
+<text x="780.0" y="175.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="12" fill="#8a1c5c" font-weight="700">N5</text>
+<line x1="150.0" y1="118.0" x2="510.0" y2="118.0" stroke="#0f766e" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="150.0" y1="118.0" x2="150.0" y2="128.0" stroke="#0f766e" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="510.0" y1="118.0" x2="510.0" y2="128.0" stroke="#0f766e" stroke-width="1.4" stroke-linecap="round"/>
+<text x="330.0" y="104.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#0f766e" font-weight="700">the majority that stored index 8</text>
+<line x1="450.0" y1="222.0" x2="810.0" y2="222.0" stroke="#b45309" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="450.0" y1="222.0" x2="450.0" y2="212.0" stroke="#b45309" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="810.0" y1="222.0" x2="810.0" y2="212.0" stroke="#b45309" stroke-width="1.4" stroke-linecap="round"/>
+<text x="630.0" y="244.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#b45309" font-weight="700">the majority a new leader must win</text>
+<circle cx="480.0" cy="170.0" r="42.0" fill="none" stroke="#b45309" stroke-width="2"/>
+<rect x="30.0" y="286.0" width="900.0" height="58.0" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2"/>
+<rect x="30.0" y="286.0" width="5.0" height="58.0" rx="2" fill="#0f766e" stroke="#0f766e" stroke-width="0"/>
+<text x="48.0" y="306.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">Any two majorities of five share at least one node, because 3 + 3 - 5 = 1. That node holds the committed entry,</text>
+<text x="48.0" y="327.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">and it will not vote for a candidate whose log is shorter than its own.</text>
+</svg>
