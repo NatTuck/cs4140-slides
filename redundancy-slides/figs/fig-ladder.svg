@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="474" viewBox="0 0 1000 474">
+<defs><marker id="arw_111827" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker><marker id="arw_0f766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker><marker id="arw_b45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="arw_b91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="arw_1d4ed8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="arw_6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="arw_4b5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker><marker id="arw_15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="arw_6d28d9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker></defs>
+<rect width="1000" height="474" fill="#ffffff"/>
+<text x="80.0" y="46.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="10" fill="#6b7280" font-weight="700">what you added</text>
+<text x="690.0" y="46.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="11" fill="#6b7280" font-weight="700">and what is now the weak point</text>
+<text x="250.0" y="90.0" text-anchor="end" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#111827" font-weight="700">one server</text>
+<circle cx="56.0" cy="85.0" r="13.0" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<text x="56.0" y="90.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#0f766e" font-weight="700">1</text>
+<rect x="280.0" y="66.0" width="120.0" height="38.0" rx="5" fill="#f0fdfa" stroke="#ccfbf1" stroke-width="1.2"/>
+<rect x="393.0" y="68.0" width="7.0" height="34.0" rx="2" fill="#b45309" stroke="#b45309" stroke-width="0"/>
+<text x="414.0" y="90.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#b45309" font-weight="700">the server</text>
+<text x="250.0" y="158.0" text-anchor="end" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#111827" font-weight="700">two servers</text>
+<circle cx="56.0" cy="153.0" r="13.0" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<text x="56.0" y="158.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#0f766e" font-weight="700">2</text>
+<rect x="280.0" y="134.0" width="190.0" height="38.0" rx="5" fill="#f0fdfa" stroke="#ccfbf1" stroke-width="1.2"/>
+<rect x="463.0" y="136.0" width="7.0" height="34.0" rx="2" fill="#b45309" stroke="#b45309" stroke-width="0"/>
+<text x="484.0" y="158.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#b45309" font-weight="700">the load balancer</text>
+<text x="250.0" y="226.0" text-anchor="end" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#111827" font-weight="700">two load balancers</text>
+<circle cx="56.0" cy="221.0" r="13.0" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<text x="56.0" y="226.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#0f766e" font-weight="700">3</text>
+<rect x="280.0" y="202.0" width="260.0" height="38.0" rx="5" fill="#f0fdfa" stroke="#ccfbf1" stroke-width="1.2"/>
+<rect x="533.0" y="204.0" width="7.0" height="34.0" rx="2" fill="#b45309" stroke="#b45309" stroke-width="0"/>
+<text x="554.0" y="226.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#b45309" font-weight="700">the address</text>
+<text x="250.0" y="294.0" text-anchor="end" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#111827" font-weight="700">two databases</text>
+<circle cx="56.0" cy="289.0" r="13.0" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<text x="56.0" y="294.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#0f766e" font-weight="700">4</text>
+<rect x="280.0" y="270.0" width="330.0" height="38.0" rx="5" fill="#f0fdfa" stroke="#ccfbf1" stroke-width="1.2"/>
+<rect x="603.0" y="272.0" width="7.0" height="34.0" rx="2" fill="#b45309" stroke="#b45309" stroke-width="0"/>
+<text x="624.0" y="294.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#b45309" font-weight="700">the promotion</text>
+<text x="250.0" y="362.0" text-anchor="end" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#111827" font-weight="700">two datacenters</text>
+<circle cx="56.0" cy="357.0" r="13.0" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<text x="56.0" y="362.0" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#0f766e" font-weight="700">5</text>
+<rect x="280.0" y="338.0" width="400.0" height="38.0" rx="5" fill="#fef3c7" stroke="#ccfbf1" stroke-width="1.2"/>
+<rect x="673.0" y="340.0" width="7.0" height="34.0" rx="2" fill="#b45309" stroke="#b45309" stroke-width="0"/>
+<text x="694.0" y="362.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="13" fill="#b45309" font-weight="700">the write topology</text>
+<rect x="50.0" y="404.0" width="900.0" height="58.0" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2"/>
+<rect x="50.0" y="404.0" width="5.0" height="58.0" rx="2" fill="#0f766e" stroke="#0f766e" stroke-width="0"/>
+<text x="68.0" y="424.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">Every rung is bought by making something new the thing that can fail. The ladder has no top rung: the last one is</text>
+<text x="68.0" y="445.0" text-anchor="start" font-family="'DejaVu Sans', 'Noto Sans Symbols 2', 'Segoe UI Symbol', 'Apple Symbols', Verdana, sans-serif" font-size="15" fill="#111827">a decision you have not had to make yet, not a place where you are safe.</text>
+</svg>

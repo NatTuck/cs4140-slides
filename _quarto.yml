@@ -4,6 +4,7 @@ project:
   render:
     - "index.qmd"
     - "nosql-slides/index.qmd"
+    - "redundancy-slides/index.qmd"
   resources:
     - "**/assets/**"
 
@@ -13,9 +14,12 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - text: NoSQL
+      - text: Lectures
         menu:
-          - nosql-slides/index.qmd
+          - text: One Commit Point (NoSQL)
+            href: nosql-slides/index.qmd
+          - text: The Second Copy (redundancy)
+            href: redundancy-slides/index.qmd
   search: true
 
 format:

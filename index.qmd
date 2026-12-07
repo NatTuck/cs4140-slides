@@ -10,3 +10,10 @@ Lecture slides for CS 4140 — Software Engineering.
   the ACID transaction assumes a single commit point, a single commit point does
   not survive multiple writers across machines, and every system in the lecture
   is a position on where that point goes and who pays for it.
+
+## Reliability
+
+- [The Second Copy](redundancy-slides/index.qmd) — one lecture on redundancy,
+  from a second web server to a second datacenter. Each copy does not remove
+  the single point of failure; it moves the decision up one level, onto the
+  load balancer, the address, the promotion, or the write topology.
